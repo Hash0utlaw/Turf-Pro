@@ -143,7 +143,7 @@ export function generateOrganizationSchema(): OrganizationSchema {
     "@type": "LocalBusiness",
     name: "Atlantic Turf Specialists",
     description:
-      "Professional artificial turf installation services for residential, commercial, and recreational properties in Charlotte, NC and surrounding areas including Matthews, Huntersville, Concord, Lake Norman, and Fort Mill SC.",
+      "Professional artificial turf installation services for residential, commercial, and recreational properties in Charlotte, NC and surrounding areas including Matthews, Huntersville, Concord, and Lake Norman.",
     url: "https://www.atlanticturfspecialists.com",
     telephone: "+1-704-995-6265",
     email: "zach@atlanticturfspecialists.com",
@@ -171,7 +171,6 @@ export function generateOrganizationSchema(): OrganizationSchema {
       { "@type": "City", name: "Weddington, NC" },
       { "@type": "City", name: "Indian Trail, NC" },
       { "@type": "City", name: "Mint Hill, NC" },
-      { "@type": "City", name: "Fort Mill, SC" },
       { "@type": "City", name: "Lake Norman Area" },
       { "@type": "State", name: "North Carolina" },
     ],
@@ -207,7 +206,11 @@ export function generateOrganizationSchema(): OrganizationSchema {
         },
       ],
     },
-    sameAs: ["https://www.facebook.com/atlanticturfspecialists", "https://www.instagram.com/atlanticturfspecialists"],
+    sameAs: [
+      "https://www.facebook.com/profile.php?id=61592075003013",
+      "https://www.instagram.com/atlanticturfspecialists/",
+      "https://maps.google.com/?cid=9841287235089913500",
+    ],
   }
 }
 

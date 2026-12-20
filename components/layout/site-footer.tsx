@@ -27,14 +27,18 @@ function SiteFooter() {
               </p>
               <div className="mt-6 flex space-x-4">
                 <Link
-                  href="#"
+                  href="https://www.facebook.com/profile.php?id=61592075003013"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label="Facebook"
                   className="text-brand-gray-dark hover:text-turf-green transition-colors"
                 >
                   <FacebookIcon />
                 </Link>
                 <Link
-                  href="#"
+                  href="https://www.instagram.com/atlanticturfspecialists/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label="Instagram"
                   className="text-brand-gray-dark hover:text-turf-green transition-colors"
                 >
@@ -159,10 +163,6 @@ function SiteFooter() {
               <span>|</span>
               <Link href="/mint-hill" className="hover:text-turf-green transition-colors">
                 Mint Hill
-              </Link>
-              <span>|</span>
-              <Link href="/fort-mill" className="hover:text-turf-green transition-colors">
-                Fort Mill SC
               </Link>
               <span>|</span>
               <Link href="/cornelius" className="hover:text-turf-green transition-colors">

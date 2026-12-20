@@ -58,7 +58,6 @@ const cities = [
   "Waxhaw",
   "Indian Trail",
   "Mint Hill",
-  "Fort Mill, SC",
   "Lake Norman Area",
 ]
 

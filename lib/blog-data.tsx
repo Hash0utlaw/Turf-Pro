@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Transform your Charlotte backyard into a personal golf oasis with a custom putting green. This comprehensive guide covers design options, installation costs, maintenance tips, and why Charlotte homeowners are investing in backyard putting greens in 2025.",
     content: `
-    <p>Charlotte, North Carolina has become a hotbed for golf enthusiasts, and with the region's mild climate and growing population of affluent homeowners, custom backyard putting greens are experiencing unprecedented popularity. From the upscale neighborhoods of Myers Park and Ballantyne, to the lakeside communities of Lake Norman and Tega Cay, Charlotte-area residents are discovering that a personal putting green offers the perfect combination of recreation, property value enhancement, and year-round enjoyment.</p>
+    <p>Charlotte, North Carolina has become a hotbed for golf enthusiasts, and with the region's mild climate and growing population of affluent homeowners, custom backyard putting greens are experiencing unprecedented popularity. From the upscale neighborhoods of Myers Park and Ballantyne, to the lakeside communities of Lake Norman and Mountain Island Lake, Charlotte-area residents are discovering that a personal putting green offers the perfect combination of recreation, property value enhancement, and year-round enjoyment.</p>
     
     <p>This comprehensive guide explores everything Charlotte homeowners need to know about installing a custom putting green, from understanding the investment and design options to navigating local considerations and maximizing your backyard golf experience in the Queen City.</p>
 

@@ -483,7 +483,7 @@ export const localSeoBlogPosts: BlogPost[] = [
 
     <h2 class="text-2xl font-bold mt-8 mb-4">How We Help With Approval</h2>
 
-    <p>Atlantic Turf Specialists has been through architectural review in communities across Charlotte, Huntersville, Cornelius, Davidson, Waxhaw, Fort Mill, Matthews, Mint Hill, Indian Trail, Concord, Mooresville, and the Lake Norman corridor. We provide the full submission package — spec sheets, drainage cross-sections, license and insurance documentation, physical samples, and comparable project photography — at no cost, because a well-documented application is faster for everyone.</p>
+    <p>Atlantic Turf Specialists has been through architectural review in communities across Charlotte, Huntersville, Cornelius, Davidson, Waxhaw, Matthews, Mint Hill, Indian Trail, Concord, Mooresville, and the Lake Norman corridor. We provide the full submission package — spec sheets, drainage cross-sections, license and insurance documentation, physical samples, and comparable project photography — at no cost, because a well-documented application is faster for everyone.</p>
 
     <p>If you have already been denied, bring us the written reason. In most cases there is a scope or specification change that resolves the board's objection without abandoning the project.</p>
 
@@ -601,7 +601,7 @@ export const localSeoBlogPosts: BlogPost[] = [
 
     <h2 class="text-2xl font-bold mt-8 mb-4">Local Experience Is Not a Marketing Line Here</h2>
 
-    <p>An installer who learned the trade in Arizona or Florida and relocated is working from a playbook built for soil that drains on its own. Charlotte's red clay punishes that assumption. Atlantic Turf Specialists builds every base for Piedmont conditions — full-depth excavation, geotextile separation, layered and compacted angular aggregate, engineered positive drainage, and mechanically restrained edges — across Charlotte, Huntersville, Cornelius, Davidson, Lake Norman, Mooresville, Concord, Matthews, Mint Hill, Indian Trail, Waxhaw, and Fort Mill.</p>
+    <p>An installer who learned the trade in Arizona or Florida and relocated is working from a playbook built for soil that drains on its own. Charlotte's red clay punishes that assumption. Atlantic Turf Specialists builds every base for Piedmont conditions — full-depth excavation, geotextile separation, layered and compacted angular aggregate, engineered positive drainage, and mechanically restrained edges — across Charlotte, Huntersville, Cornelius, Davidson, Lake Norman, Mooresville, Concord, Matthews, Mint Hill, Indian Trail, and Waxhaw.</p>
 
     <p><strong>Want to know what your specific lot needs?</strong> <a href="/contact" class="text-green-600 hover:text-green-700 underline font-semibold">Request a free on-site assessment</a> — we will evaluate your soil, grade, and drainage before quoting a single square foot.</p>
     `,
@@ -722,7 +722,7 @@ export const localSeoBlogPosts: BlogPost[] = [
 
     <h2 class="text-2xl font-bold mt-8 mb-4">Get It Specified Correctly</h2>
 
-    <p>Atlantic Turf Specialists has completed pool surround installations throughout Charlotte, the Lake Norman corridor, Waxhaw, Fort Mill, and Tega Cay. We specify chlorine and saltwater resistant turf with heat-reflective fibers and cooling infill, engineer drainage for splash volume on top of Charlotte's clay subsoil, and detail coping transitions so the finished edge looks deliberate.</p>
+    <p>Atlantic Turf Specialists has completed pool surround installations throughout Charlotte, the Lake Norman corridor, and Waxhaw. We specify chlorine and saltwater resistant turf with heat-reflective fibers and cooling infill, engineer drainage for splash volume on top of Charlotte's clay subsoil, and detail coping transitions so the finished edge looks deliberate.</p>
 
     <p><strong>Planning a pool surround project?</strong> <a href="/contact" class="text-green-600 hover:text-green-700 underline font-semibold">Request a free consultation</a> or <a href="/portfolio" class="text-green-600 hover:text-green-700 underline font-semibold">browse our completed pool installations</a>.</p>
     `,
@@ -851,7 +851,7 @@ export const localSeoBlogPosts: BlogPost[] = [
 
     <h2 class="text-2xl font-bold mt-8 mb-4">Institutional Playground Work in the Charlotte Area</h2>
 
-    <p>Atlantic Turf Specialists installs playground safety surfacing for churches, schools, daycares, HOAs, and municipal facilities across Charlotte, Huntersville, Cornelius, Davidson, Matthews, Mint Hill, Indian Trail, Waxhaw, Concord, Mooresville, and Fort Mill. We are licensed and insured, we provide full ASTM and IPEMA documentation for your compliance file, we coordinate with playground equipment installers, and we schedule around school calendars and weekend services to keep facilities operating.</p>
+    <p>Atlantic Turf Specialists installs playground safety surfacing for churches, schools, daycares, HOAs, and municipal facilities across Charlotte, Huntersville, Cornelius, Davidson, Matthews, Mint Hill, Indian Trail, Waxhaw, Concord, and Mooresville. We are licensed and insured, we provide full ASTM and IPEMA documentation for your compliance file, we coordinate with playground equipment installers, and we schedule around school calendars and weekend services to keep facilities operating.</p>
 
     <p><strong>Planning a playground project?</strong> <a href="/contact" class="text-green-600 hover:text-green-700 underline font-semibold">Request a consultation and bid</a> — we will document fall height requirements for your specific equipment before quoting.</p>
     `,
@@ -1134,7 +1134,7 @@ export const localSeoBlogPosts: BlogPost[] = [
 
     <h2 class="text-2xl font-bold mt-8 mb-4">How We Work With Builders</h2>
 
-    <p>Atlantic Turf Specialists subcontracts to general contractors, custom home builders, landscape design-build firms, pool builders, and developers throughout Charlotte, Huntersville, Cornelius, Davidson, Lake Norman, Mooresville, Concord, Matthews, Mint Hill, Indian Trail, Waxhaw, and Fort Mill. We are licensed and insured, we provide COIs and additional insured endorsements on request, we hold committed date windows, and we build every base for Piedmont clay conditions with documented drainage.</p>
+    <p>Atlantic Turf Specialists subcontracts to general contractors, custom home builders, landscape design-build firms, pool builders, and developers throughout Charlotte, Huntersville, Cornelius, Davidson, Lake Norman, Mooresville, Concord, Matthews, Mint Hill, Indian Trail, and Waxhaw. We are licensed and insured, we provide COIs and additional insured endorsements on request, we hold committed date windows, and we build every base for Piedmont clay conditions with documented drainage.</p>
 
     <p>We also bid from plans, provide submittal-ready product data and warranty documentation, and deliver an owner maintenance handoff at closeout so the callback never reaches your desk.</p>
 
