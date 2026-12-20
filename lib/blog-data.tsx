@@ -1859,7 +1859,7 @@ export const blogPosts: BlogPost[] = [
     title: "Fall Artificial Turf Maintenance: The Complete Guide to Preparing Your Synthetic Lawn for Winter 2025",
     date: "2025-09-16",
     author: "Atlantic Turf Specialists Team",
-    image: "/portfolio/fall-turf-maintenance.jpg",
+    image: "/portfolio/hardscape-pondrock-putting-green-woods.jpg",
     excerpt:
       "Essential fall maintenance tips to keep your artificial turf looking perfect through winter. Learn professional techniques for leaf removal, deep cleaning, drainage preparation, and seasonal care that extends your synthetic lawn's lifespan.",
     content: `
