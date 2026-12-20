@@ -83,7 +83,6 @@ const localBusinessSchema = {
   "@id": "https://www.atlanticturfspecialists.com/matthews",
   url: "https://www.atlanticturfspecialists.com/matthews",
   telephone: "+1-704-995-6265",
-  priceRange: "$$-$$$",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Matthews",

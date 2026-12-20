@@ -65,7 +65,6 @@ const localBusinessSchema = {
   "@id": "https://www.atlanticturfspecialists.com/indian-trail",
   url: "https://www.atlanticturfspecialists.com/indian-trail",
   telephone: "+1-704-995-6265",
-  priceRange: "$$-$$$",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Indian Trail",

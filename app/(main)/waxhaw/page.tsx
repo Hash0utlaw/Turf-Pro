@@ -65,7 +65,6 @@ const localBusinessSchema = {
   "@id": "https://www.atlanticturfspecialists.com/waxhaw",
   url: "https://www.atlanticturfspecialists.com/waxhaw",
   telephone: "+1-704-995-6265",
-  priceRange: "$$-$$$",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Waxhaw",

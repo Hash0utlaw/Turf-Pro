@@ -73,7 +73,6 @@ const localBusinessSchema = {
   "@id": "https://www.atlanticturfspecialists.com/concord",
   url: "https://www.atlanticturfspecialists.com/concord",
   telephone: "+1-704-995-6265",
-  priceRange: "$$-$$$",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Concord",

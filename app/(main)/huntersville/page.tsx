@@ -65,7 +65,6 @@ const localBusinessSchema = {
   "@id": "https://www.atlanticturfspecialists.com/huntersville",
   url: "https://www.atlanticturfspecialists.com/huntersville",
   telephone: "+1-704-995-6265",
-  priceRange: "$$-$$$",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Huntersville",

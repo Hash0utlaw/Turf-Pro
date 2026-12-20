@@ -66,7 +66,6 @@ const localBusinessSchema = {
   "@id": "https://www.atlanticturfspecialists.com/lake-norman",
   url: "https://www.atlanticturfspecialists.com/lake-norman",
   telephone: "+1-704-995-6265",
-  priceRange: "$$-$$$",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Lake Norman",

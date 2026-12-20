@@ -3,6 +3,7 @@
 export interface OrganizationSchema {
   "@context": "https://schema.org"
   "@type": "LocalBusiness"
+  "@id": string
   name: string
   description: string
   url: string
@@ -25,7 +26,6 @@ export interface OrganizationSchema {
     "@type": "City" | "State"
     name: string
   }>
-  priceRange?: string
   openingHours?: string[]
   hasOfferCatalog?: {
     "@type": "OfferCatalog"
@@ -113,7 +113,6 @@ export interface ServiceSchema {
   offers?: {
     "@type": "Offer"
     availability: string
-    priceRange?: string
   }
 }
 
@@ -141,6 +140,7 @@ export function generateOrganizationSchema(): OrganizationSchema {
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@id": "https://www.atlanticturfspecialists.com/#business",
     name: "Atlantic Turf Specialists",
     description:
       "Professional artificial turf installation services for residential, commercial, and recreational properties in Charlotte, NC and surrounding areas including Matthews, Huntersville, Concord, and Lake Norman.",
@@ -174,7 +174,6 @@ export function generateOrganizationSchema(): OrganizationSchema {
       { "@type": "City", name: "Lake Norman Area" },
       { "@type": "State", name: "North Carolina" },
     ],
-    priceRange: "$$-$$$",
     openingHours: ["Monday-Friday 08:00-18:00", "Saturday 09:00-14:00"],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
@@ -301,7 +300,6 @@ export function generateServiceSchema(name: string, description: string, service
     offers: {
       "@type": "Offer",
       availability: "https://schema.org/InStock",
-      priceRange: "$$-$$$",
     },
   }
 }

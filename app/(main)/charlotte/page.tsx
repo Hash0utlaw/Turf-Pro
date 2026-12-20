@@ -90,7 +90,6 @@ const localBusinessSchema = {
   "@id": "https://www.atlanticturfspecialists.com/charlotte",
   url: "https://www.atlanticturfspecialists.com/charlotte",
   telephone: "+1-704-995-6265",
-  priceRange: "$$-$$$",
   address: {
     "@type": "PostalAddress",
     streetAddress: "",
