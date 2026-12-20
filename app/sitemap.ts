@@ -3,7 +3,6 @@ import { blogPosts } from "@/lib/blog-data"
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.atlanticturfspecialists.com"
-  const currentDate = new Date()
 
   // Published blog posts, newest first. The six most recent articles get a small
   // priority boost so crawlers pick up fresh content faster.
@@ -22,49 +21,41 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticUrls = [
     {
       url: baseUrl,
-      lastModified: currentDate,
       changeFrequency: "weekly" as const,
       priority: 1.0,
     },
     {
       url: `${baseUrl}/services`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     },
     {
       url: `${baseUrl}/portfolio`,
-      lastModified: currentDate,
       changeFrequency: "weekly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/contact`,
-      lastModified: currentDate,
       changeFrequency: "yearly" as const,
       priority: 0.7,
     },
     {
       url: `${baseUrl}/blog`,
-      lastModified: currentDate,
       changeFrequency: "weekly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/faq`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/privacy-policy`,
-      lastModified: currentDate,
       changeFrequency: "yearly" as const,
       priority: 0.3,
     },
     {
       url: `${baseUrl}/terms-of-service`,
-      lastModified: currentDate,
       changeFrequency: "yearly" as const,
       priority: 0.3,
     },
@@ -74,43 +65,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const serviceUrls = [
     {
       url: `${baseUrl}/putting-greens`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     },
     {
       url: `${baseUrl}/pet-friendly-turf`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     },
     {
       url: `${baseUrl}/recreational-turf`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     },
     {
       url: `${baseUrl}/residential-lawn-turf`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     },
     {
       url: `${baseUrl}/commercial-turf`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     },
     {
       url: `${baseUrl}/general-turf-installation`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     },
     {
       url: `${baseUrl}/general-contractors`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     },
@@ -119,67 +103,56 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const locationUrls = [
     {
       url: `${baseUrl}/charlotte`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/huntersville`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/cornelius`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/concord`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/matthews`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/lake-norman`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/mooresville`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/davidson`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/waxhaw`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/indian-trail`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/mint-hill`,
-      lastModified: currentDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
