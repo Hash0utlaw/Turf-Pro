@@ -4,7 +4,6 @@ import { useForm, type Resolver } from "react-hook-form"
 import { zodResolver } from "@hookform/resolvers/zod"
 import { toast } from "sonner"
 import { useEffect, useRef, useState, useCallback } from "react"
-import type { google } from "googlemaps"
 
 import { contactFormSchema, type ContactFormInputs } from "@/lib/contact-form-schema"
 import { sendContactEmail, type SendContactEmailResult } from "./send-contact-email"
