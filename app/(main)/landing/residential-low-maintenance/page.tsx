@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   title: "Low Maintenance Artificial Turf for Residential Yards Charlotte NC",
   description:
     "Transform your yard with beautiful, low-maintenance artificial turf. No mowing, no watering, no hassle. Perfect green lawns year-round in Charlotte and surrounding areas. Get your free quote today!",
+  alternates: {
+    canonical: "https://www.atlanticturfspecialists.com/landing/residential-low-maintenance",
+  },
   robots: { index: false, follow: true },
   openGraph: {
     title: "Low Maintenance Artificial Turf for Residential Yards | Atlantic Turf Specialists",

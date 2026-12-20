@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   title: "Custom Putting Greens & Playground Turf Installation Charlotte NC",
   description:
     "Transform your backyard with custom putting greens and safe playground turf. Perfect for families who want recreation and fun at home. Professional installation in Charlotte and surrounding areas. Get your free quote today!",
+  alternates: {
+    canonical: "https://www.atlanticturfspecialists.com/landing/putting-greens-playgrounds",
+  },
   robots: { index: false, follow: true },
   openGraph: {
     title: "Custom Putting Greens & Playground Turf | Atlantic Turf Specialists",

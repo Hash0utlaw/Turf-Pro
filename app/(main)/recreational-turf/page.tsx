@@ -21,6 +21,9 @@ export async function generateMetadata(): Promise<Metadata> {
       "synthetic sports field Huntersville",
       "recreation center turf Charlotte",
     ],
+    alternates: {
+      canonical: "https://www.atlanticturfspecialists.com/recreational-turf",
+    },
     openGraph: {
       title: "Playground & Sports Turf Charlotte NC | Recreational Turf Installation | Atlantic Turf Specialists",
       description:
