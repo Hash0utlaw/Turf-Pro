@@ -5,6 +5,7 @@ import Script from "next/script"
 import { ContactPageClient } from "@/app/(main)/contact/ContactPageClient"
 import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
+import { GoogleReviews } from "@/components/reviews/google-reviews"
 
 export const metadata: Metadata = {
   title: "Premium Artificial Turf Installation Charlotte NC",
@@ -157,27 +158,6 @@ const portfolioGrid = [
     alt: "Side yard turf with river rock pathway — Charlotte NC",
     label: "Side Yard & Pathway — Charlotte, NC",
     className: "",
-  },
-]
-
-const reviews = [
-  {
-    name: "Michael T.",
-    location: "Myers Park, Charlotte NC",
-    text: "The putting green they built for us is absolutely stunning. Our neighbors cannot stop asking about it. Atlantic Turf showed up on time, worked clean, and the finished product exceeded every expectation.",
-    stars: 5,
-  },
-  {
-    name: "Sarah & James K.",
-    location: "Ballantyne, Charlotte NC",
-    text: "We replaced our entire backyard lawn and added a pool surround. The transformation is unbelievable. It looks better than real grass and we have not touched it once since installation.",
-    stars: 5,
-  },
-  {
-    name: "David R.",
-    location: "Lake Norman, NC",
-    text: "From the first quote to the final cleanup, everything was professional and seamless. The crew was respectful of our property and the result is stunning. Highly recommend to anyone in the area.",
-    stars: 5,
   },
 ]
 
@@ -402,35 +382,7 @@ export default function GeneralContractorsPage() {
         </div>
       </section>
 
-      {/* ── REVIEWS ────────────────────────────────────────────── */}
-      <section className="py-24 bg-background">
-        <div className="container mx-auto px-4 max-w-6xl">
-          <div className="text-center mb-16">
-            <p className="text-primary font-semibold tracking-widest text-xs uppercase mb-4">5-Star Reviews</p>
-            <h2 className="text-4xl md:text-5xl font-extrabold text-foreground text-balance">
-              What Our Clients Say
-            </h2>
-          </div>
-          <div className="grid md:grid-cols-3 gap-6">
-            {reviews.map((review) => (
-              <div key={review.name} className="bg-card border border-border rounded-2xl p-8">
-                <div className="flex gap-0.5 mb-5">
-                  {Array.from({ length: review.stars }).map((_, i) => (
-                    <svg key={i} className="h-4 w-4 text-primary fill-primary" viewBox="0 0 24 24">
-                      <path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
-                    </svg>
-                  ))}
-                </div>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-6 italic">&ldquo;{review.text}&rdquo;</p>
-                <div>
-                  <p className="font-bold text-foreground text-sm">{review.name}</p>
-                  <p className="text-xs text-muted-foreground">{review.location}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <GoogleReviews />
 
       {/* ── QUOTE FORM ─────────────────────────────────────────── */}
       <section id="get-quote" className="py-24 bg-card border-t border-border">

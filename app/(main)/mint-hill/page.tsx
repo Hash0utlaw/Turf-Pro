@@ -3,11 +3,11 @@ import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
-import { Phone, MapPin, Star, CheckCircle2, Award, Shield, Clock } from "lucide-react"
+import { Phone, MapPin, CheckCircle2, Award, Shield, Clock } from "lucide-react"
 import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
+import { GoogleReviews } from "@/components/reviews/google-reviews"
 
 export const metadata: Metadata = {
   title: "Artificial Turf Installation Mint Hill NC",
@@ -83,11 +83,6 @@ const localBusinessSchema = {
     { "@type": "City", name: "Harrisburg, NC" },
     { "@type": "City", name: "Stallings, NC" },
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5",
-    reviewCount: "50",
-  },
 }
 
 export default function MintHillPage() {
@@ -291,92 +286,7 @@ export default function MintHillPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">What Mint Hill Residents Are Saying</h2>
-            <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="flex">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-6 w-6 fill-yellow-400 text-yellow-400" />
-                ))}
-              </div>
-              <span className="text-xl font-semibold">5.0 Stars from 50+ Reviews</span>
-            </div>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Avatar>
-                    <AvatarImage src="/placeholder.svg?height=40&width=40" alt="Kevin & Diane B." />
-                    <AvatarFallback>KB</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold">Kevin & Diane B.</p>
-                    <p className="text-sm text-gray-500">Mint Hill</p>
-                  </div>
-                </div>
-                <div className="flex mb-3">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700">
-                  "Best home improvement we've done in Mint Hill! Our backyard is now our favorite spot — looks
-                  amazing and we haven't touched a lawn mower since."
-                </p>
-              </CardContent>
-            </Card>
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Avatar>
-                    <AvatarImage src="/placeholder.svg?height=40&width=40" alt="Linda O." />
-                    <AvatarFallback>LO</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold">Linda O.</p>
-                    <p className="text-sm text-gray-500">Mint Hill</p>
-                  </div>
-                </div>
-                <div className="flex mb-3">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700">
-                  "The team was professional from start to finish. The turf looks so real that my neighbors thought
-                  we hired a lawn crew every week!"
-                </p>
-              </CardContent>
-            </Card>
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Avatar>
-                    <AvatarImage src="/placeholder.svg?height=40&width=40" alt="Paul M." />
-                    <AvatarFallback>PM</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold">Paul M.</p>
-                    <p className="text-sm text-gray-500">Mint Hill</p>
-                  </div>
-                </div>
-                <div className="flex mb-3">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700">
-                  "Atlantic Turf Specialists did an outstanding job on our commercial property. The turf has held up
-                  perfectly through heavy use and looks great every day."
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+      <GoogleReviews />
 
       <section className="py-20 bg-turf-green text-white">
         <div className="container mx-auto px-4 text-center">

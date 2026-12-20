@@ -3,11 +3,11 @@ import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
-import { Phone, MapPin, Star, CheckCircle2, Award, Shield, Clock } from "lucide-react"
+import { Phone, MapPin, CheckCircle2, Award, Shield, Clock } from "lucide-react"
 import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
+import { GoogleReviews } from "@/components/reviews/google-reviews"
 
 export const metadata: Metadata = {
     title: "Artificial Turf Installation Huntersville NC",
@@ -77,11 +77,6 @@ const localBusinessSchema = {
     { "@type": "City", name: "Cornelius, NC" },
     { "@type": "City", name: "Davidson, NC" },
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5",
-    reviewCount: "50",
-  },
 }
 
 export default function HuntersvillePage() {
@@ -305,95 +300,7 @@ export default function HuntersvillePage() {
         </div>
       </section>
 
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">What Huntersville Residents Are Saying</h2>
-            <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="flex">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-6 w-6 fill-yellow-400 text-yellow-400" />
-                ))}
-              </div>
-              <span className="text-xl font-semibold">5.0 Stars from 50+ Reviews</span>
-            </div>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Avatar>
-                    <AvatarImage src="/placeholder.svg?height=40&width=40" alt="Mark & Lisa T." />
-                    <AvatarFallback>MT</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold">Mark & Lisa T.</p>
-                    <p className="text-sm text-gray-500">Birkdale Village</p>
-                  </div>
-                </div>
-                <div className="flex mb-3">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700">
-                  "Our Birkdale Village home looks incredible with the new turf! Professional installation and excellent
-                  customer service throughout."
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Avatar>
-                    <AvatarImage src="/placeholder.svg?height=40&width=40" alt="Amanda P." />
-                    <AvatarFallback>AP</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold">Amanda P.</p>
-                    <p className="text-sm text-gray-500">Huntersville</p>
-                  </div>
-                </div>
-                <div className="flex mb-3">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700">
-                  "Living near Lake Norman, we wanted a yard that could handle the heat and humidity. This artificial
-                  turf is perfect year-round!"
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Avatar>
-                    <AvatarImage src="/placeholder.svg?height=40&width=40" alt="Steve R." />
-                    <AvatarFallback>SR</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold">Steve R.</p>
-                    <p className="text-sm text-gray-500">Business Owner</p>
-                  </div>
-                </div>
-                <div className="flex mb-3">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700">
-                  "Best investment for our Huntersville commercial property. Low maintenance, always looks great, and
-                  tenants love it!"
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+      <GoogleReviews />
 
       {/* Final CTA */}
       <section className="py-20 bg-turf-green text-white">

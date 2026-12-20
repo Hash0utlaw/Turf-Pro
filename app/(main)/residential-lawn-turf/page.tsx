@@ -4,6 +4,7 @@ import { Leaf, Droplets, Sun } from "lucide-react"
 import Link from "next/link"
 import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema } from "@/lib/structured-data"
+import { GoogleReviews } from "@/components/reviews/google-reviews"
 
 export const metadata: Metadata = {
   title: "Residential Artificial Turf Charlotte NC | Home Lawn Installation",
@@ -87,20 +88,6 @@ const pageContent: ServicePageTemplateProps = {
     },
   ],
 
-  testimonials: [
-    {
-      name: "The Miller Family",
-      text: "Our backyard has been completely transformed. The kids and the dog love it, and I love not having to mow it every weekend!",
-      stars: 5,
-    },
-    {
-      name: "Jessica P.",
-      text: "I was hesitant about 'fake grass' but this looks and feels so real. Our water bill has dropped dramatically. Worth every penny.",
-      stars: 5,
-    },
-  ],
-  testimonialsTitle: "What Our Clients Are Saying",
-
   finalCtaTitle: "Ready for Your Dream Lawn?",
   finalCtaSubtitle:
     "Let's talk about your project. Our team is ready to provide a no-obligation quote and answer all your questions about residential turf installation in Charlotte NC.",
@@ -139,6 +126,7 @@ export default function ResidentialLawnTurfPage() {
         </div>
       </div>
       <ServicePageTemplate {...pageContent} />
+      <GoogleReviews />
     </>
   )
 }
