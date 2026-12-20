@@ -1777,7 +1777,7 @@ export const blogPosts: BlogPost[] = [
     slug: "top-5-maintenance-tips-for-artificial-turf",
     title: "Top 5 Maintenance Tips for Your Artificial Turf",
     date: "2025-07-11",
-    author: "Jane Doe, Turf Expert",
+    author: "Atlantic Turf Specialists Team",
     image: "/portfolio/sports-field-aritifical-turf-hero.jpg",
     excerpt:
       "Keep your artificial lawn looking pristine with these five simple maintenance tips. From regular brushing to dealing with spills, we've got you covered.",
@@ -1812,7 +1812,7 @@ export const blogPosts: BlogPost[] = [
     slug: "choosing-the-right-turf-for-your-home",
     title: "How to Choose the Right Artificial Turf for Your Home",
     date: "2025-07-04",
-    author: "John Smith, Lead Installer",
+    author: "Atlantic Turf Specialists Team",
     image: "/portfolio/pet-friendly-lawn-turf-hero.jpg",
     excerpt:
       "Not all turf is created equal. Learn about the key factors to consider when selecting the perfect artificial grass for your residential needs.",
@@ -1835,7 +1835,7 @@ export const blogPosts: BlogPost[] = [
     slug: "diy-vs-professional-turf-installation",
     title: "DIY vs. Professional Turf Installation: Which is Right for You?",
     date: "2025-06-28",
-    author: "Jane Doe, Turf Expert",
+    author: "Atlantic Turf Specialists Team",
     image: "/portfolio/general-turf-installation.jpg",
     excerpt:
       "Tempted to install your own turf? We break down the pros and cons of DIY versus hiring a professional team to help you make an informed decision.",
@@ -1859,7 +1859,7 @@ export const blogPosts: BlogPost[] = [
     title: "Fall Artificial Turf Maintenance: The Complete Guide to Preparing Your Synthetic Lawn for Winter 2025",
     date: "2025-09-16",
     author: "Atlantic Turf Specialists Team",
-    image: "/portfolio/fall-turf-maintenance.jpg",
+    image: "/portfolio/hardscape-pondrock-putting-green-woods.jpg",
     excerpt:
       "Essential fall maintenance tips to keep your artificial turf looking perfect through winter. Learn professional techniques for leaf removal, deep cleaning, drainage preparation, and seasonal care that extends your synthetic lawn's lifespan.",
     content: `
