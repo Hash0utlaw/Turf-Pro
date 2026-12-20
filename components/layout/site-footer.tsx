@@ -161,10 +161,6 @@ function SiteFooter() {
                 Mint Hill
               </Link>
               <span>|</span>
-              <Link href="/fort-mill" className="hover:text-turf-green transition-colors">
-                Fort Mill SC
-              </Link>
-              <span>|</span>
               <Link href="/cornelius" className="hover:text-turf-green transition-colors">
                 Cornelius
               </Link>
