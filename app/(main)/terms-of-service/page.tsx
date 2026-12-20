@@ -24,7 +24,8 @@ export default function TermsOfServicePage() {
             Terms of Service
           </h1>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-brand-gray-text md:text-xl">
-            Last Updated: {new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+            {/* Update this date whenever the policy text changes. */}
+            Last Updated: December 19, 2026
           </p>
         </div>
       </section>
