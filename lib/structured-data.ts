@@ -206,7 +206,11 @@ export function generateOrganizationSchema(): OrganizationSchema {
         },
       ],
     },
-    sameAs: ["https://www.facebook.com/atlanticturfspecialists", "https://www.instagram.com/atlanticturfspecialists"],
+    sameAs: [
+      "https://www.facebook.com/profile.php?id=61592075003013",
+      "https://www.instagram.com/atlanticturfspecialists/",
+      "https://maps.google.com/?cid=9841287235089913500",
+    ],
   }
 }
 
