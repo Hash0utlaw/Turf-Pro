@@ -10,7 +10,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-    title: "Artificial Turf Installation Huntersville NC | Atlantic Turf Specialists",
+    title: "Artificial Turf Installation Huntersville NC",
   description:
     "Professional artificial turf installation in Huntersville NC near Lake Norman. Beautiful synthetic grass for residential & commercial properties. Free quotes! Call (704) 995-6265",
   keywords: [

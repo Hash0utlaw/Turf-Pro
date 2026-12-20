@@ -5,7 +5,7 @@ import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema, generateVideoSchema } from "@/lib/structured-data"
 
 export const metadata: Metadata = {
-  title: "Backyard Putting Green Installation Charlotte NC | Custom Golf Greens | Atlantic Turf Specialists",
+  title: "Backyard Putting Green Installation Charlotte NC | Custom Golf Greens",
   description:
     "Custom backyard putting green installation in Charlotte NC. Professional-grade synthetic turf with true ball roll. Perfect for Lake Norman, Ballantyne & Myers Park homes. Get your free putting green quote!",
   keywords: [

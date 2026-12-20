@@ -6,7 +6,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Turf Subcontractor for General Contractors Charlotte NC | Atlantic Turf Specialists",
+  title: "Turf Subcontractor for General Contractors Charlotte NC",
   description:
     "Atlantic Turf Specialists is Charlotte's trusted artificial turf subcontractor for general contractors, custom home builders, and commercial developers. Licensed, insured, bid-ready.",
   keywords: [

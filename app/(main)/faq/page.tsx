@@ -1,13 +1,13 @@
 import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
+import { ChevronDown } from "lucide-react"
 import { StructuredData } from "@/components/structured-data"
 import { generateBreadcrumbSchema, generateFaqSchema } from "@/lib/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions | Artificial Turf Charlotte NC | Atlantic Turf Specialists",
+  title: "Frequently Asked Questions | Artificial Turf Charlotte NC",
   description:
     "Get expert answers to common questions about artificial turf installation, maintenance, costs, and benefits in Charlotte NC. Atlantic Turf Specialists covers everything from how long turf lasts to pet safety.",
   keywords: [
@@ -186,22 +186,21 @@ export default function FAQPage() {
               <h3 className="text-2xl font-semibold text-foreground mb-6 pb-2 border-b-2 border-turf-green">
                 {category.category}
               </h3>
-              <Accordion type="single" collapsible className="space-y-4">
+              <div className="space-y-4">
                 {category.questions.map((faq, faqIndex) => (
-                  <AccordionItem
+                  <details
                     key={faqIndex}
-                    value={`${categoryIndex}-${faqIndex}`}
-                    className="border border-turf-green/20 rounded-lg px-6 py-2 bg-brand-gray-light hover:border-turf-green/40 transition-colors"
+                    name={`faq-${categoryIndex}`}
+                    className="group border border-turf-green/20 rounded-lg px-6 py-2 bg-brand-gray-light hover:border-turf-green/40 transition-colors"
                   >
-                    <AccordionTrigger className="text-left text-lg font-medium text-foreground hover:text-turf-green-light">
+                    <summary className="flex flex-1 items-center justify-between py-4 font-medium transition-all hover:underline cursor-pointer list-none [&::-webkit-details-marker]:hidden text-left text-lg text-foreground hover:text-turf-green-light">
                       {faq.question}
-                    </AccordionTrigger>
-                    <AccordionContent className="text-brand-gray-text leading-relaxed pt-2">
-                      {faq.answer}
-                    </AccordionContent>
-                  </AccordionItem>
+                      <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-200 group-open:rotate-180" />
+                    </summary>
+                    <div className="pb-4 pt-2 text-sm text-brand-gray-text leading-relaxed">{faq.answer}</div>
+                  </details>
                 ))}
-              </Accordion>
+              </div>
             </div>
           ))}
 

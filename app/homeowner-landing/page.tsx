@@ -7,7 +7,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Premium Artificial Turf Installation Charlotte NC | Atlantic Turf Specialists",
+  title: "Premium Artificial Turf Installation Charlotte NC",
   description:
     "Transform your Charlotte backyard into a luxury outdoor living space with Atlantic Turf Specialists. Custom putting greens, pool surrounds, and full lawn installs. Get your free quote today.",
   keywords: [
@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/homeowner-landing",
   },
+  robots: { index: false, follow: true },
   openGraph: {
     title: "Premium Artificial Turf Installation Charlotte NC | Atlantic Turf Specialists",
     description:

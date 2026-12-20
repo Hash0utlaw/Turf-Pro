@@ -10,7 +10,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Artificial Turf Installation Indian Trail NC | Atlantic Turf Specialists",
+  title: "Artificial Turf Installation Indian Trail NC",
   description:
     "Professional artificial turf installation in Indian Trail NC. Beautiful synthetic grass for Indian Trail homes, backyards & putting greens. Serving Matthews, Stallings & surrounding areas. Free quotes! Call (704) 995-6265",
   keywords: [

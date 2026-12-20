@@ -8,7 +8,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-    title: "Artificial Turf Installation Matthews NC | Atlantic Turf Specialists",
+    title: "Artificial Turf Installation Matthews NC",
   description:
     "Professional artificial turf installation in Matthews NC. Beautiful synthetic grass for residential lawns, commercial properties & putting greens. Free quotes! Call (704) 995-6265",
   keywords: [

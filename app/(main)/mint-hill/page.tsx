@@ -10,7 +10,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Artificial Turf Installation Mint Hill NC | Atlantic Turf Specialists",
+  title: "Artificial Turf Installation Mint Hill NC",
   description:
     "Professional artificial turf installation in Mint Hill NC. Beautiful synthetic grass for Mint Hill homes, backyards & putting greens. Serving east Charlotte & Matthews areas. Free quotes! Call (704) 995-6265",
   keywords: [

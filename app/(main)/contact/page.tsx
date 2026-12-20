@@ -6,7 +6,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Contact Us | Free Turf Quote Charlotte NC | Atlantic Turf Specialists",
+  title: "Contact Us | Free Turf Quote Charlotte NC",
   description:
     "Contact Atlantic Turf Specialists for a free artificial turf quote in Charlotte NC. Reach us by phone at (704) 995-6265, email, or our online form. Serving Charlotte, Matthews, Huntersville, Concord & Lake Norman.",
   keywords: [

@@ -3,7 +3,7 @@ import Link from "next/link"
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Privacy Policy | Atlantic Turf Specialists",
+    title: "Privacy Policy",
     description:
       "Read the Privacy Policy for Atlantic Turf Specialists to understand how we collect, use, and protect your personal data.",
     robots: {
@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage() {
       <section className="py-12 md:py-16">
         <div className="container px-4 md:px-6 max-w-3xl mx-auto prose prose-lg prose-headings:text-turf-green-dark prose-a:text-turf-green hover:prose-a:text-turf-green-dark">
           <p>
-            Atlantic Turf Specialists ("us", "we", or "our") operates the [Your Website URL] website (the "Service"). This page
+            Atlantic Turf Specialists ("us", "we", or "our") operates the https://www.atlanticturfspecialists.com website (the "Service"). This page
             informs you of our policies regarding the collection, use, and disclosure of personal data when you use our
             Service and the choices you have associated with that data.
           </p>
@@ -161,11 +161,11 @@ export default function PrivacyPolicyPage() {
           <h2>9. Contact Us</h2>
           <p>If you have any questions about this Privacy Policy, please contact us:</p>
           <ul>
-            <li>By email: [Your Contact Email]</li>
+            <li>By email: zach@atlanticturfspecialists.com</li>
             <li>
               By visiting this page on our website: <Link href="/#contact">Contact Us</Link>
             </li>
-            <li>By phone number: [Your Phone Number]</li>
+            <li>By phone number: (704) 995-6265</li>
           </ul>
         </div>
       </section>

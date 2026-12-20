@@ -1,4 +1,4 @@
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
+import { ChevronDown } from "lucide-react"
 
 const faqItems = [
   {
@@ -59,22 +59,21 @@ export default function FaqSection() {
             Find answers to common questions about our turf products and services.
           </p>
         </div>
-        <Accordion type="single" collapsible className="w-full space-y-3">
+        <div className="w-full space-y-3">
           {faqItems.map((item, index) => (
-            <AccordionItem
+            <details
               key={index}
-              value={`item-${index}`}
-              className="bg-card border border-border/40 rounded-2xl shadow-soft px-2"
+              name="home-faq"
+              className="group bg-card border border-border/40 rounded-2xl shadow-soft px-2"
             >
-              <AccordionTrigger className="p-6 text-left text-lg font-medium text-foreground hover:no-underline">
+              <summary className="flex flex-1 items-center justify-between font-medium transition-all cursor-pointer list-none [&::-webkit-details-marker]:hidden p-6 text-left text-lg text-foreground">
                 {item.question}
-              </AccordionTrigger>
-              <AccordionContent className="p-6 pt-0 text-base text-brand-gray-text leading-relaxed">
-                {item.answer}
-              </AccordionContent>
-            </AccordionItem>
+                <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-200 group-open:rotate-180" />
+              </summary>
+              <div className="p-6 pt-0 text-base text-brand-gray-text leading-relaxed">{item.answer}</div>
+            </details>
           ))}
-        </Accordion>
+        </div>
       </div>
     </section>
   )

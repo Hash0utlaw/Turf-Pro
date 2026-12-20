@@ -7,7 +7,7 @@ import { generateServiceSchema, generateBreadcrumbSchema } from "@/lib/structure
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Pet-Friendly Artificial Turf Charlotte NC | Dog Turf Installation | Atlantic Turf Specialists",
+    title: "Pet-Friendly Artificial Turf Charlotte NC | Dog Turf Installation",
     description:
       "Safe, durable pet turf installation in Charlotte NC. Easy-clean dog runs & pet-friendly artificial grass with excellent drainage. Perfect for Charlotte's climate. No mud, no mess!",
     keywords: [

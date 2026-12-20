@@ -10,7 +10,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Artificial Turf Installation Davidson NC | Lake Norman | Atlantic Turf Specialists",
+  title: "Artificial Turf Installation Davidson NC | Lake Norman",
   description:
     "Professional artificial turf installation in Davidson NC. Beautiful synthetic grass for Davidson homes & businesses near Lake Norman. Free quotes! Call (704) 995-6265",
   keywords: [

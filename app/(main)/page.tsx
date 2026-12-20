@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import HeroSection from "@/components/sections/hero-section"
 
 export const metadata: Metadata = {
-  title: "Artificial Turf Installation Charlotte NC | Atlantic Turf Specialists",
+  title: "Artificial Turf Installation Charlotte NC",
   description:
     "Charlotte's #1 artificial turf company. Professional synthetic grass installation for residential lawns, backyard putting greens, pet-friendly turf & commercial properties. Serving Charlotte, Huntersville, Matthews, Concord & Lake Norman. Free quotes! Call (704) 995-6265",
   keywords: [

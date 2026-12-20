@@ -10,7 +10,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Artificial Turf Installation Cornelius NC | Lake Norman Area | Atlantic Turf Specialists",
+  title: "Artificial Turf Installation Cornelius NC | Lake Norman Area",
   description:
     "Professional artificial turf installation in Cornelius NC on Lake Norman. Beautiful synthetic grass for waterfront homes & commercial properties. Free quotes! Call (704) 995-6265",
   keywords: [

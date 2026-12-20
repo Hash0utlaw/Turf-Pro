@@ -2,6 +2,7 @@ import type React from "react"
 import type { Metadata } from "next"
 import { Inter } from "next/font/google"
 import Script from "next/script"
+import { Analytics } from "@vercel/analytics/react"
 import "./globals.css"
 import { Toaster } from "@/components/ui/toaster"
 import { CookieConsentBanner } from "@/components/cookie-consent-banner"
@@ -120,6 +121,7 @@ export default function RootLayout({
         <div className="relative flex min-h-screen flex-col">{children}</div>
         <Toaster />
         <CookieConsentBanner />
+        <Analytics />
       </body>
     </html>
   )

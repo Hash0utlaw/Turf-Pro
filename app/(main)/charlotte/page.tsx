@@ -7,7 +7,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-    title: "Artificial Turf Installation Company Charlotte NC | Atlantic Turf Specialists",
+    title: "Artificial Turf Installation Company Charlotte NC",
   description:
     "Charlotte's #1 artificial turf installation company. Professional synthetic grass for homes & businesses in Charlotte, Matthews, Huntersville, Lake Norman & surrounding NC areas. Free quotes!",
   keywords: [

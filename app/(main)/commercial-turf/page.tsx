@@ -6,7 +6,7 @@ import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema } from "@/lib/structured-data"
 
 export const metadata: Metadata = {
-  title: "Commercial Artificial Turf Charlotte NC | Business Turf Installation | Atlantic Turf Specialists",
+  title: "Commercial Artificial Turf Charlotte NC | Business Turf Installation",
   description:
     "Professional commercial turf installation in Charlotte NC. Perfect for restaurants, breweries, office parks, apartments & HOAs. Durable, low-maintenance synthetic grass. Serving Uptown, NoDa, South End & beyond.",
   keywords: [

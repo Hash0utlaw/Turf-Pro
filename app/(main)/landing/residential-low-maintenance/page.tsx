@@ -7,9 +7,10 @@ import { Check, Clock, Droplets, Scissors, DollarSign, Sparkles, Star, Phone } f
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Low Maintenance Artificial Turf for Residential Yards | Atlantic Turf Specialists Charlotte NC",
+  title: "Low Maintenance Artificial Turf for Residential Yards Charlotte NC",
   description:
     "Transform your yard with beautiful, low-maintenance artificial turf. No mowing, no watering, no hassle. Perfect green lawns year-round in Charlotte and surrounding areas. Get your free quote today!",
+  robots: { index: false, follow: true },
   openGraph: {
     title: "Low Maintenance Artificial Turf for Residential Yards | Atlantic Turf Specialists",
     description: "Beautiful, hassle-free lawns with artificial turf. No mowing, no watering, no maintenance.",

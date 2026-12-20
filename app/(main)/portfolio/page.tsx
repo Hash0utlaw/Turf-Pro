@@ -4,7 +4,7 @@ import { portfolioItems } from "@/lib/portfolio-data"
 import { StructuredData } from "@/components/structured-data"
 
 export const metadata: Metadata = {
-  title: "Portfolio | Artificial Turf Installation Projects Charlotte NC | Atlantic Turf Specialists",
+  title: "Portfolio | Artificial Turf Installation Projects Charlotte NC",
   description:
     "Browse our portfolio of completed artificial turf projects in Charlotte NC — residential lawns, commercial spaces, backyard putting greens, pet-friendly turf, and more. See real results from Atlantic Turf Specialists.",
   keywords: [

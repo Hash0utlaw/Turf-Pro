@@ -191,29 +191,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]
 
-  const landingPageUrls = [
-    {
-      url: `${baseUrl}/homeowner-landing`,
-      lastModified: currentDate,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/landing/residential-low-maintenance`,
-      lastModified: currentDate,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/landing/putting-greens-playgrounds`,
-      lastModified: currentDate,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    },
-  ]
-
   // Combine all URLs and sort by priority (highest first) for better SEO
-  const allUrls = [...staticUrls, ...serviceUrls, ...locationUrls, ...landingPageUrls, ...postUrls]
+  const allUrls = [...staticUrls, ...serviceUrls, ...locationUrls, ...postUrls]
 
   return allUrls.sort((a, b) => b.priority - a.priority)
 }

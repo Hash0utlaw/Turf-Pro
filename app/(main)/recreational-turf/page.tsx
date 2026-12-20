@@ -6,7 +6,7 @@ import { generateServiceSchema, generateBreadcrumbSchema, generateVideoSchema } 
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Playground & Sports Turf Charlotte NC | Recreational Turf Installation | Atlantic Turf Specialists",
+    title: "Playground & Sports Turf Charlotte NC | Recreational Turf Installation",
     description:
       "Safe playground turf & sports field installation in Charlotte NC. Perfect for schools, daycares, churches & recreation centers. Shock-absorbent, durable synthetic grass for active play areas.",
     keywords: [

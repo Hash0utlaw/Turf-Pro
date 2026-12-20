@@ -10,7 +10,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-    title: "Artificial Turf Installation Lake Norman NC | Atlantic Turf Specialists",
+    title: "Artificial Turf Installation Lake Norman NC",
   description:
     "Professional artificial turf installation for Lake Norman waterfront homes. Beautiful synthetic grass for Cornelius, Davidson, Huntersville & Mooresville. Free quotes! Call (704) 995-6265",
   keywords: [

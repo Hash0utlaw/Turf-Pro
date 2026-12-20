@@ -14,12 +14,6 @@ const InstagramIcon = () => (
   </svg>
 )
 
-const TwitterIcon = () => (
-  <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-    <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" />
-  </svg>
-)
-
 function SiteFooter() {
   return (
     <footer className="bg-brand-gray-light border-t border-turf-green/30">
@@ -45,13 +39,6 @@ function SiteFooter() {
                   className="text-brand-gray-dark hover:text-turf-green transition-colors"
                 >
                   <InstagramIcon />
-                </Link>
-                <Link
-                  href="#"
-                  aria-label="Twitter"
-                  className="text-brand-gray-dark hover:text-turf-green transition-colors"
-                >
-                  <TwitterIcon />
                 </Link>
               </div>
             </div>
@@ -84,13 +71,8 @@ function SiteFooter() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/homeowner-landing" className="text-base text-brand-gray-text hover:text-turf-green">
-                      Homeowner Landing
-                    </Link>
-                  </li>
-                  <li>
                     <Link href="/general-contractors" className="text-base text-brand-gray-text hover:text-turf-green">
-                      GC Landing
+                      General Contractors
                     </Link>
                   </li>
                 </ul>

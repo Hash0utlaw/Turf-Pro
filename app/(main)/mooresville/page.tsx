@@ -10,7 +10,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Artificial Turf Installation Mooresville NC | Lake Norman | Atlantic Turf Specialists",
+  title: "Artificial Turf Installation Mooresville NC | Lake Norman",
   description:
     "Professional artificial turf installation in Mooresville NC. Beautiful synthetic grass for Lake Norman waterfront homes & commercial properties in Mooresville. Free quotes! Call (704) 995-6265",
   keywords: [

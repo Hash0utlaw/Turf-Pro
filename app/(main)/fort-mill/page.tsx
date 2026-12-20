@@ -10,7 +10,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Artificial Turf Installation Fort Mill SC | Atlantic Turf Specialists",
+  title: "Artificial Turf Installation Fort Mill SC",
   description:
     "Professional artificial turf installation in Fort Mill SC. Beautiful synthetic grass for Fort Mill homes, luxury properties & putting greens. Serving Tega Cay, Indian Land & Charlotte areas. Free quotes! Call (704) 995-6265",
   keywords: [

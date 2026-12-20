@@ -5,7 +5,7 @@ import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema } from "@/lib/structured-data"
 
 export const metadata: Metadata = {
-  title: "Expert Turf Installation Services | The Perfect Foundation | Atlantic Turf Specialists",
+  title: "Expert Turf Installation Services | The Perfect Foundation",
   description:
     "Learn about our meticulous turf installation process. From ground preparation to the final touches, we guarantee a flawless, long-lasting result for any project.",
   alternates: {

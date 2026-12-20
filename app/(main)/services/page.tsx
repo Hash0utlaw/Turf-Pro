@@ -11,7 +11,7 @@ import { generateBreadcrumbSchema } from "@/lib/structured-data"
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Our Artificial Turf Services | Atlantic Turf Specialists",
+    title: "Our Artificial Turf Services",
     description:
       "Explore a comprehensive range of artificial turf services from Atlantic Turf Specialists, including putting greens, pet-friendly solutions, recreational turf, and professional installation.",
     alternates: {

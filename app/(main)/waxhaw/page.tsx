@@ -10,7 +10,7 @@ import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Artificial Turf Installation Waxhaw NC | Atlantic Turf Specialists",
+  title: "Artificial Turf Installation Waxhaw NC",
   description:
     "Professional artificial turf installation in Waxhaw NC. Beautiful synthetic grass for Waxhaw homes, luxury properties & putting greens. Serving Marvin, Weddington & surrounding areas. Free quotes! Call (704) 995-6265",
   keywords: [

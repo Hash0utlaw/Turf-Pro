@@ -3,7 +3,7 @@ import Link from "next/link"
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Terms of Service | Atlantic Turf Specialists",
+    title: "Terms of Service",
     description: "Read the Terms of Service for using the Atlantic Turf Specialists website and services.",
     robots: {
       index: true,
@@ -188,7 +188,7 @@ export default function TermsOfServicePage() {
             <li>
               By visiting this page on our website: <Link href="/contact">Contact Us</Link>
             </li>
-            <li>By phone number: (555) 123-4567</li>
+            <li>By phone number: (704) 995-6265</li>
           </ul>
         </div>
       </section>

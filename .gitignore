@@ -29,3 +29,6 @@ next-env.d.ts
 
 # Local Environment Variables
 .env.local
+
+# local review screenshots
+/review-screenshots/

@@ -7,9 +7,10 @@ import { Check, Users, Trophy, Heart, Shield, Sparkles, Star, Phone } from "luci
 import { PhoneLink } from "@/components/phone-link"
 
 export const metadata: Metadata = {
-  title: "Custom Putting Greens & Playground Turf Installation | Atlantic Turf Specialists Charlotte NC",
+  title: "Custom Putting Greens & Playground Turf Installation Charlotte NC",
   description:
     "Transform your backyard with custom putting greens and safe playground turf. Perfect for families who want recreation and fun at home. Professional installation in Charlotte and surrounding areas. Get your free quote today!",
+  robots: { index: false, follow: true },
   openGraph: {
     title: "Custom Putting Greens & Playground Turf | Atlantic Turf Specialists",
     description: "Bring the fun home with custom putting greens and safe playground turf for your backyard.",
