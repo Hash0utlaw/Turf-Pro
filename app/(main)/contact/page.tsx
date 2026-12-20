@@ -75,11 +75,6 @@ const contactSchema = {
       closes: "14:00",
     },
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5",
-    reviewCount: "50",
-  },
 }
 
 export default function ContactPage() {

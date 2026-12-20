@@ -3,8 +3,9 @@ import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Check, Users, Trophy, Heart, Shield, Sparkles, Star, Phone } from "lucide-react"
+import { Check, Users, Trophy, Heart, Shield, Sparkles, Phone } from "lucide-react"
 import { PhoneLink } from "@/components/phone-link"
+import { GoogleReviews } from "@/components/reviews/google-reviews"
 
 export const metadata: Metadata = {
   title: "Custom Putting Greens & Playground Turf Installation Charlotte NC",
@@ -164,65 +165,7 @@ export default function PuttingGreensPlaygroundsLanding() {
         </div>
       </section>
 
-      {/* Social Proof Section */}
-      <section className="py-16 md:py-20 bg-brand-gray-light">
-        <div className="container px-4 md:px-6">
-          <div className="max-w-4xl mx-auto text-center space-y-8">
-            <div className="flex justify-center gap-1 mb-4">
-              {[...Array(5)].map((_, i) => (
-                <Star key={i} className="h-8 w-8 text-yellow-400 fill-yellow-400" />
-              ))}
-            </div>
-            <h2 className="text-3xl md:text-4xl font-bold">Trusted by Charlotte Area Families</h2>
-            <div className="grid md:grid-cols-3 gap-8 pt-8">
-              <Card>
-                <CardContent className="p-6 text-center">
-                  <div className="flex justify-center mb-3">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-5 w-5 text-yellow-400 fill-yellow-400" />
-                    ))}
-                  </div>
-                  <p className="text-muted-foreground italic mb-4">
-                    "Our backyard putting green is the best investment we've made. The kids love it, and I've improved
-                    my golf game significantly!"
-                  </p>
-                  <p className="font-semibold">- John M., Matthews</p>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardContent className="p-6 text-center">
-                  <div className="flex justify-center mb-3">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-5 w-5 text-yellow-400 fill-yellow-400" />
-                    ))}
-                  </div>
-                  <p className="text-muted-foreground italic mb-4">
-                    "The playground turf is perfect for our kids. It's soft, safe, and stays clean. No more muddy shoes
-                    or grass stains!"
-                  </p>
-                  <p className="font-semibold">- Sarah T., Huntersville</p>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardContent className="p-6 text-center">
-                  <div className="flex justify-center mb-3">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-5 w-5 text-yellow-400 fill-yellow-400" />
-                    ))}
-                  </div>
-                  <p className="text-muted-foreground italic mb-4">
-                    "Atlantic Turf Specialists designed an amazing putting green with multiple holes. Professional quality and
-                    installation. Highly recommend!"
-                  </p>
-                  <p className="font-semibold">- David R., Lake Norman</p>
-                </CardContent>
-              </Card>
-            </div>
-          </div>
-        </div>
-      </section>
+      <GoogleReviews />
 
       {/* Gallery Section */}
       <section className="py-16 md:py-24 bg-white">

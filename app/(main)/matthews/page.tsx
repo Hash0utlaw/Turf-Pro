@@ -6,6 +6,8 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Phone, MapPin, Star, Check, ArrowRight } from "lucide-react"
 import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
+import { GoogleReviews } from "@/components/reviews/google-reviews"
+import { googleProfileUrl } from "@/lib/reviews"
 
 export const metadata: Metadata = {
     title: "Artificial Turf Installation Matthews NC",
@@ -83,7 +85,6 @@ const localBusinessSchema = {
   "@id": "https://www.atlanticturfspecialists.com/matthews",
   url: "https://www.atlanticturfspecialists.com/matthews",
   telephone: "+1-704-995-6265",
-  priceRange: "$$-$$$",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Matthews",
@@ -96,11 +97,6 @@ const localBusinessSchema = {
     { "@type": "City", name: "Mint Hill, NC" },
     { "@type": "City", name: "Indian Trail, NC" },
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5",
-    reviewCount: "50",
-  },
 }
 
 export default function MatthewsPage() {
@@ -177,7 +173,14 @@ export default function MatthewsPage() {
                   </div>
                   <div>
                     <div className="font-bold text-2xl">5.0</div>
-                    <div className="text-sm text-gray-600">50+ Reviews</div>
+                    <a
+                      href={googleProfileUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-gray-700 underline underline-offset-2"
+                    >
+                      on Google
+                    </a>
                   </div>
                 </div>
               </div>
@@ -316,93 +319,7 @@ export default function MatthewsPage() {
         </div>
       </section>
 
-      {/* Testimonials Section */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">What Matthews Residents Say</h2>
-            <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="flex">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-6 w-6 fill-yellow-400 text-yellow-400" />
-                ))}
-              </div>
-              <span className="text-xl font-semibold">5.0 Stars - Rated by Local Homeowners</span>
-            </div>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            <Card className="border-t-4 border-t-turf-green">
-              <CardContent className="p-8">
-                <div className="flex mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-6 text-lg leading-relaxed">
-                  "Excellent work on our Matthews backyard! The turf looks amazing and the installation was
-                  professional. Our kids and dog absolutely love it. Highly recommend!"
-                </p>
-                <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-full bg-turf-green-light flex items-center justify-center text-turf-green-dark font-bold text-xl">
-                    J
-                  </div>
-                  <div>
-                    <p className="font-bold">Jennifer W.</p>
-                    <p className="text-sm text-gray-500">Matthews, NC</p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="border-t-4 border-t-turf-green">
-              <CardContent className="p-8">
-                <div className="flex mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-6 text-lg leading-relaxed">
-                  "Our Matthews putting green is incredible! Perfect ball roll and looks like a real golf course. Turf
-                  Professionals exceeded our expectations in every way."
-                </p>
-                <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-full bg-turf-green-light flex items-center justify-center text-turf-green-dark font-bold text-xl">
-                    R
-                  </div>
-                  <div>
-                    <p className="font-bold">Robert L.</p>
-                    <p className="text-sm text-gray-500">Matthews, NC</p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="border-t-4 border-t-turf-green">
-              <CardContent className="p-8">
-                <div className="flex mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-6 text-lg leading-relaxed">
-                  "Best decision for our commercial property in Matthews. Low maintenance, looks great year-round, and
-                  our tenants absolutely love the transformation!"
-                </p>
-                <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-full bg-turf-green-light flex items-center justify-center text-turf-green-dark font-bold text-xl">
-                    D
-                  </div>
-                  <div>
-                    <p className="font-bold">David K.</p>
-                    <p className="text-sm text-gray-500">Matthews Property Owner</p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+      <GoogleReviews />
 
       {/* Why Choose Section */}
       <section className="py-20 bg-turf-green-extralight">

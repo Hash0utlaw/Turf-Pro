@@ -3,11 +3,11 @@ import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
-import { Phone, MapPin, Star, CheckCircle2, Award, Shield, Clock } from "lucide-react"
+import { Phone, MapPin, CheckCircle2, Award, Shield, Clock } from "lucide-react"
 import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
+import { GoogleReviews } from "@/components/reviews/google-reviews"
 
 export const metadata: Metadata = {
   title: "Artificial Turf Installation Waxhaw NC",
@@ -65,7 +65,6 @@ const localBusinessSchema = {
   "@id": "https://www.atlanticturfspecialists.com/waxhaw",
   url: "https://www.atlanticturfspecialists.com/waxhaw",
   telephone: "+1-704-995-6265",
-  priceRange: "$$-$$$",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Waxhaw",
@@ -84,11 +83,6 @@ const localBusinessSchema = {
     { "@type": "City", name: "Weddington, NC" },
     { "@type": "City", name: "Indian Trail, NC" },
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5",
-    reviewCount: "50",
-  },
 }
 
 export default function WaxhawPage() {
@@ -295,92 +289,7 @@ export default function WaxhawPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">What Waxhaw Residents Are Saying</h2>
-            <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="flex">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-6 w-6 fill-yellow-400 text-yellow-400" />
-                ))}
-              </div>
-              <span className="text-xl font-semibold">5.0 Stars from 50+ Reviews</span>
-            </div>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Avatar>
-                    <AvatarImage src="/placeholder.svg?height=40&width=40" alt="Mark & Susan H." />
-                    <AvatarFallback>MH</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold">Mark & Susan H.</p>
-                    <p className="text-sm text-gray-500">Waxhaw</p>
-                  </div>
-                </div>
-                <div className="flex mb-3">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700">
-                  "Our Waxhaw property looks like it belongs on a magazine cover. The installation team was
-                  exceptional and the quality is beyond what we expected."
-                </p>
-              </CardContent>
-            </Card>
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Avatar>
-                    <AvatarImage src="/placeholder.svg?height=40&width=40" alt="Jennifer P." />
-                    <AvatarFallback>JP</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold">Jennifer P.</p>
-                    <p className="text-sm text-gray-500">Waxhaw</p>
-                  </div>
-                </div>
-                <div className="flex mb-3">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700">
-                  "I have three dogs and the pet-friendly turf has been a game changer. No more muddy paws — ever!
-                  Highly recommend Atlantic Turf Specialists."
-                </p>
-              </CardContent>
-            </Card>
-            <Card className="hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Avatar>
-                    <AvatarImage src="/placeholder.svg?height=40&width=40" alt="Greg F." />
-                    <AvatarFallback>GF</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold">Greg F.</p>
-                    <p className="text-sm text-gray-500">Marvin Area</p>
-                  </div>
-                </div>
-                <div className="flex mb-3">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700">
-                  "Had a custom putting green installed and it's absolutely perfect. My neighbors keep asking who did
-                  the work — I send them to Atlantic Turf every time."
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+      <GoogleReviews />
 
       <section className="py-20 bg-turf-green text-white">
         <div className="container mx-auto px-4 text-center">

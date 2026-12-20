@@ -178,7 +178,7 @@ export default function ResidentialLowMaintenanceLanding() {
                   </div>
                   <p className="text-muted-foreground italic mb-4">
                     "I was referred to this company, I knew the quality was going to be good but they blew my mind with
-                    how fast and amazing it all turned out."
+                    how fast and amazing it all turned out. Would highly recommend them for any of your turf needs."
                   </p>
                   <p className="font-semibold">- Dwayne Matthews</p>
                 </CardContent>
@@ -193,7 +193,7 @@ export default function ResidentialLowMaintenanceLanding() {
                   </div>
                   <p className="text-muted-foreground italic mb-4">
                     "The upfront cost of artificial turf is saving me hundreds of dollars a month on landscaping
-                    maintenance. I highly recommend!"
+                    maintenance at my Airbnb. I highly recommend!"
                   </p>
                   <p className="font-semibold">- Mike Bradley</p>
                 </CardContent>
@@ -207,8 +207,8 @@ export default function ResidentialLowMaintenanceLanding() {
                     ))}
                   </div>
                   <p className="text-muted-foreground italic mb-4">
-                    "These guys crushed it! Made my yard look insanely good. Super chill crew, showed up on time, got it
-                    done right."
+                    "These guys crushed it! Atlantic Turf Specialists made my yard look insanely good. Super chill crew,
+                    showed up on time, got it done right."
                   </p>
                   <p className="font-semibold">- Zack Malal</p>
                 </CardContent>
