@@ -33,7 +33,7 @@ export function BlogPostCard({ post }: BlogPostCardProps) {
           <div className="flex items-center">
             <Calendar className="mr-1 h-4 w-4" />
             <time dateTime={post.date}>
-              {new Date(post.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+              {new Date(post.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}
             </time>
           </div>
         </div>
