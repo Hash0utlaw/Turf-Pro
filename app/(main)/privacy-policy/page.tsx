@@ -6,6 +6,9 @@ export async function generateMetadata(): Promise<Metadata> {
     title: "Privacy Policy",
     description:
       "Read the Privacy Policy for Atlantic Turf Specialists to understand how we collect, use, and protect your personal data.",
+    alternates: {
+      canonical: "https://www.atlanticturfspecialists.com/privacy-policy",
+    },
     robots: {
       // Good practice to ensure search engines can index your policy
       index: true,

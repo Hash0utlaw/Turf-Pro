@@ -5,6 +5,9 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Terms of Service",
     description: "Read the Terms of Service for using the Atlantic Turf Specialists website and services.",
+    alternates: {
+      canonical: "https://www.atlanticturfspecialists.com/terms-of-service",
+    },
     robots: {
       index: true,
       follow: true,
