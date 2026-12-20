@@ -30,7 +30,7 @@ export async function sendContactEmail(values: ContactFormInputs): Promise<SendC
   const resend = new Resend(RESEND_API_KEY)
 
   const { data, error } = await resend.emails.send({
-    from: "Atlantic Turf Specialists <onboarding@resend.dev>",
+    from: "Atlantic Turf Specialists <quotes@atlanticturfspecialists.com>",
     to: [RECIPIENT],
     replyTo: email,
     subject: `New Inquiry from ${name} — ${location}`,
