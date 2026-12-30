@@ -25,10 +25,10 @@ export const metadata: Metadata = {
     description:
       "Get a free artificial turf quote from Atlantic Turf Specialists. Call (704) 995-6265 or submit our online form. Serving Charlotte, NC and surrounding areas.",
     path: "/contact",
-    image: "/contact-hero.jpg",
-    imageAlt: "Atlantic Turf Specialists contact and service area - Charlotte NC",
-    imageWidth: 1024,
-    imageHeight: 1024,
+    image: "/portfolio/artificial-turf-backyard-install-06.webp",
+    imageAlt: "Curved turf lawn edged with river rock beside a white house, with bare trees behind it",
+    imageWidth: 2400,
+    imageHeight: 1800,
   }),
 }
 
@@ -98,8 +98,8 @@ export default function ContactPage() {
       {/* Hero Image */}
       <div className="relative w-full h-64 md:h-80 lg:h-96 overflow-hidden">
         <Image
-          src="/contact-hero.jpg"
-          alt="Premium artificial turf installation by Atlantic Turf Specialists"
+          src="/portfolio/artificial-turf-backyard-install-06.webp"
+          alt="Curved turf lawn edged with river rock beside a white house, with bare trees behind it"
           fill
           className="object-cover object-center"
           priority

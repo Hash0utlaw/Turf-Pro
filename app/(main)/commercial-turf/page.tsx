@@ -57,8 +57,8 @@ const pageContent: ServicePageTemplateProps = {
     "Contributes to LEED credits and sustainability goals.",
   ],
 
-  featuresImageSrc: "/commercial-courtyard-turf.png",
-  featuresImageAlt: "Corporate courtyard with artificial turf for employees in Charlotte NC business district",
+  featuresImageSrc: "/portfolio/commercial-turf-brewery.jpg",
+  featuresImageAlt: "Outdoor patio with turf, wicker sofas, white tables and striped umbrellas beside a brick building",
   featuresTitle: "Engineered for Performance & Durability",
   featuresText:
     "We provide commercial turf that not only looks professional but is built to perform. Our products are perfect for office parks, retail storefronts, apartment complexes, and public event spaces in Charlotte, offering a reliable and attractive surface.",

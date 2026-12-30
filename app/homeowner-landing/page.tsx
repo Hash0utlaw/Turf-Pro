@@ -184,15 +184,17 @@ export default function GeneralContractorsPage() {
             className="object-cover opacity-60"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+          {/* Keeps the text side readable; phones get an even layer because the text spans the full width */}
+          <div className="absolute inset-0 bg-black/60 md:bg-gradient-to-r md:from-black/75 md:via-black/45 md:to-transparent md:bg-transparent" />
         </div>
 
         <div className="relative container mx-auto px-4 max-w-6xl pb-20 pt-48">
-          <p className="text-primary font-semibold tracking-[0.25em] text-xs uppercase mb-5">
+          <p className="text-turf-green-light font-semibold tracking-[0.25em] text-xs uppercase mb-5">
             Charlotte&apos;s Premium Turf Installer
           </p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight text-white leading-[0.95] text-balance mb-8 max-w-4xl">
             Your Backyard,{" "}
-            <span className="text-primary">Elevated.</span>
+            <span className="text-turf-green-light">Elevated.</span>
           </h1>
           <p className="text-lg md:text-xl text-white/70 max-w-xl leading-relaxed mb-10">
             Premium artificial turf installations for Charlotte homeowners who expect the best.

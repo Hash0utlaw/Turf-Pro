@@ -2116,7 +2116,8 @@ export const blogPosts: BlogPost[] = [
     title: "Winter Artificial Turf Preparation: Essential Steps to Protect Your Investment Through Cold Weather 2025",
     date: "2025-09-22",
     author: "Atlantic Turf Specialists Team",
-    image: "/blog/winter-turf-preparation-hero.jpg",
+    image: "/portfolio/artificial-turf-backyard-install-06.webp",
+    imageAlt: "Curved turf lawn edged with river rock beside a white house, with bare trees behind it",
     excerpt:
       "Prepare your artificial turf for winter with this comprehensive guide. Learn professional techniques for cold weather protection, snow management, ice prevention, and maintenance strategies that ensure your synthetic lawn survives harsh winter conditions and emerges perfect in spring.",
     content: `

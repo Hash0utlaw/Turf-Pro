@@ -32,10 +32,10 @@ export async function generateMetadata(): Promise<Metadata> {
       description:
         "Discover all the ways Atlantic Turf Specialists can transform your outdoor and indoor spaces with premium turf.",
       path: "/services",
-      image: "/all-services-overview.png",
-      imageAlt: "Overview of Various Turf Applications",
-      imageWidth: 1024,
-      imageHeight: 680,
+      image: "/portfolio/backyard-putting-green-turf.jpg",
+      imageAlt: "Curved backyard putting green edged with boulders, with two Adirondack chairs behind it",
+      imageWidth: 2400,
+      imageHeight: 1800,
     }),
   }
 }
@@ -46,42 +46,48 @@ const allServicesList = [
     title: "Backyard Putting Greens",
     description: "Custom-designed golf greens for practice and leisure, right in your backyard.",
     href: "/putting-greens",
-    imgSrc: "/luxury-backyard-putting-green.png",
+    imgSrc: "/portfolio/backyard-putting-green-turf.jpg",
+    imgAlt: "Curved backyard putting green edged with boulders, with two Adirondack chairs behind it",
   },
   {
     icon: PawPrint,
     title: "Pet-Friendly Turf",
     description: "Safe, durable, and easy-to-clean turf solutions perfect for your furry companions.",
     href: "/pet-friendly-turf",
-    imgSrc: "/happy-dog-turf.png",
+    imgSrc: "/portfolio/privacy-fence-general-turf-backyard.jpg",
+    imgAlt: "Fenced backyard turf lawn with a retaining wall and a wood privacy fence",
   },
   {
     icon: Users,
     title: "Recreational & Sports Turf",
     description: "High-performance turf for playgrounds, sports courts, and active areas.",
     href: "/recreational-turf",
-    imgSrc: "/recreational-sports-turf.png",
+    imgSrc: "/portfolio/commercial-playground-side-view-turf.jpg",
+    imgAlt: "Turf playground with wooden play structures, teal roofs and a curved gray path",
   },
   {
     icon: Zap,
     title: "Residential Lawn Turf",
     description: "Beautiful, low-maintenance artificial lawns that stay green all year round.",
     href: "/residential-lawn-turf",
-    imgSrc: "/residential-lawn-hero.png",
+    imgSrc: "/portfolio/artificial-turf-backyard-install-07.webp",
+    imgAlt: "Turf lawn beside a black-and-white brick house, bordered by dark mulch and shrubs",
   },
   {
     icon: Building,
     title: "Commercial Turf Solutions",
     description: "Durable and attractive turf for businesses, public spaces, and commercial landscapes.",
     href: "/commercial-turf",
-    imgSrc: "/commercial-turf-hero.png",
+    imgSrc: "/portfolio/artificial-turf-commercial-install-01.webp",
+    imgAlt: "Turf on both sides of a concrete walkway under a louvered pergola, with a white picket fence in front",
   },
   {
     icon: Wrench,
     title: "General Turf Installation",
     description: "Expert installation for any artificial turf project, ensuring a flawless finish.",
     href: "/general-turf-installation",
-    imgSrc: "/turf-installation-process.png",
+    imgSrc: "/portfolio/commercial-turf-installation-workers.jpg",
+    imgAlt: "Three crew members rolling out turf over a gray stone base at a fenced site",
   },
 ]
 
@@ -116,7 +122,7 @@ export default function AllServicesPage() {
                 <div className="relative h-56 w-full overflow-hidden">
                   <Image
                     src={service.imgSrc || "/placeholder.svg"}
-                    alt={`Image for ${service.title}`}
+                    alt={service.imgAlt}
                     fill
                     style={{ objectFit: "cover" }}
                     className="transition-transform duration-300 group-hover:scale-105"
