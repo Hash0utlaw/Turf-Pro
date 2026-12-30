@@ -18,6 +18,8 @@ export interface PortfolioItem {
   description: string
   imageUrl: string
   gallery?: string[]
+  /** One per gallery photo, in order. Falls back to the title and photo number. */
+  galleryAlts?: string[]
   details: { label: string; value: string }[]
 }
 
@@ -1345,7 +1347,11 @@ export const portfolioItems: PortfolioItem[] = [
     imageUrl: "/portfolio/pool-deck-artificial-turf-aerial-view.jpg",
     gallery: [
       "/portfolio/pool-deck-artificial-turf-aerial-view.jpg",
-      "/portfolio/modern-pool-artificial-turf-hardscape.jpg",
+      "/portfolio/pool-hardscape-general-turf-bighome.jpg",
+    ],
+    galleryAlts: [
+      "Turf meeting a curved stone pool coping, seen from above",
+      "Aerial view of a backyard with a pool and spa, a turf lawn and a fire pit patio",
     ],
     details: [
       { label: "Location", value: "Modern Residential" },

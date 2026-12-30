@@ -95,7 +95,7 @@ export default function PortfolioClient({ allItems }: Props) {
                         <div className="relative w-full aspect-[4/3]">
                           <Image
                             src={url}
-                            alt={`${selectedItem.title} — photo ${i + 1}`}
+                            alt={selectedItem.galleryAlts?.[i] ?? `${selectedItem.title} — photo ${i + 1}`}
                             fill
                             sizes="(max-width: 768px) 95vw, 900px"
                             className="object-cover"

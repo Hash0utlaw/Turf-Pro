@@ -17,16 +17,16 @@ export const metadata: Metadata = {
     description:
       "Learn about our meticulous turf installation process, ensuring a flawless and long-lasting result.",
     path: "/general-turf-installation",
-    image: "/portfolio/sports-field-aritifical-turf-hero.jpg",
-    imageAlt: "A pristine artificial turf sports field at sunrise, with a white line in the foreground.",
-    imageWidth: 1456,
-    imageHeight: 816,
+    image: "/portfolio/grace-covenant-church-playground-05.webp",
+    imageAlt: "Turf play courtyard with a small wooden playhouse, a balance log and shade sails overhead",
+    imageWidth: 2400,
+    imageHeight: 1800,
   }),
 }
 
 const pageContent: ServicePageTemplateProps = {
-  heroImageSrc: "/portfolio/sports-field-aritifical-turf-hero.jpg",
-  heroImageAlt: "A pristine artificial turf sports field at sunrise, with a white line in the foreground.",
+  heroImageSrc: "/portfolio/grace-covenant-church-playground-05.webp",
+  heroImageAlt: "Turf play courtyard with a small wooden playhouse, a balance log and shade sails overhead",
   heroTitle: "Expert Turf Installation",
   heroSubtitle:
     "A perfect lawn starts with a flawless installation. Our certified team uses industry-leading techniques to ensure your turf is beautiful, durable, and long-lasting.",

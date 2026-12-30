@@ -117,7 +117,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </div>
 
             <div className="relative w-full aspect-video mb-8 rounded-lg overflow-hidden">
-              <Image src={post.image || "/placeholder.svg"} alt={post.title} fill className="object-cover" priority />
+              <Image src={post.image || "/placeholder.svg"} alt={post.imageAlt ?? post.title} fill className="object-cover" priority />
             </div>
 
             <div

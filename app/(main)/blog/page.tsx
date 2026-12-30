@@ -38,8 +38,8 @@ export default function BlogPage() {
     <div className="bg-background">
       <header className="relative overflow-hidden py-24">
         <Image
-          src="/portfolio/sports-field-aritifical-turf-hero.jpg"
-          alt="Artificial turf sports field installation by Atlantic Turf Specialists"
+          src="/portfolio/grace-covenant-church-playground-06.webp"
+          alt="Turf play courtyard with a winding path, a wooden play ship and shade sails overhead"
           fill
           className="object-cover object-center"
           priority
