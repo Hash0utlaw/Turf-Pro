@@ -743,6 +743,7 @@ export const localSeoBlogPosts: BlogPost[] = [
     date: "2026-07-27",
     author: "Atlantic Turf Specialists Team",
     image: "/portfolio/grace-covenant-church-playground-01.webp",
+    imageAlt: "Turf play area with wooden stepping platforms, log posts and a balance beam",
     excerpt:
       "Playground turf isn't decorative — it's safety surfacing governed by ASTM standards, IPEMA certification, and ADA accessibility rules. Here's what facility managers at Charlotte-area schools, churches, and daycares need to specify and document.",
     content: `

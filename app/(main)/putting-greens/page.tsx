@@ -29,10 +29,10 @@ export const metadata: Metadata = {
     description:
       "Custom backyard putting green installation in Charlotte NC. Professional-grade synthetic turf with true ball roll. Perfect for Lake Norman, Ballantyne & Myers Park homes.",
     path: "/putting-greens",
-    image: "/putting-green-with-night-lighting.jpg",
-    imageAlt: "Custom backyard putting green installation in Charlotte NC by Atlantic Turf Specialists",
-    imageWidth: 1024,
-    imageHeight: 1024,
+    image: "/portfolio/putting-green-night-lights.jpg",
+    imageAlt: "Backyard putting green at dusk with glowing cups and white flags, edged in stone",
+    imageWidth: 2400,
+    imageHeight: 1800,
   }),
 }
 
@@ -69,7 +69,7 @@ export default function PuttingGreensPage() {
   const videoSchema = generateVideoSchema(
     "Custom Putting Green Installation - Atlantic Turf Specialists",
     "Watch how we install professional-quality custom putting greens for residential backyards. Our artificial turf greens offer true ball roll and realistic performance for year-round golf practice at home.",
-    "https://www.atlanticturfspecialists.com/putting-green-with-night-lighting.jpg",
+    "https://www.atlanticturfspecialists.com/portfolio/putting-green-night-lights.jpg",
     "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/turf-pro-putting-green-residential-home-medium-iB8P1yagGBoib76YM5qXM7kY15ka6A.mp4",
     "2024-01-15",
     "PT45S",
@@ -108,7 +108,7 @@ export default function PuttingGreensPage() {
           playsInline
           className="absolute inset-0 w-full h-full object-cover"
           aria-hidden="true"
-          poster="/putting-green-with-night-lighting.jpg"
+          poster="/_next/image?url=%2Fportfolio%2Fputting-green-night-lights.jpg&w=1920&q=75"
         >
           <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/turf-pro-putting-green-residential-home-medium-iB8P1yagGBoib76YM5qXM7kY15ka6A.mp4" type="video/mp4" />
         </video>

@@ -181,18 +181,21 @@ export default function GeneralContractorsPage() {
             fill
             priority
             sizes="100vw"
-            className="object-cover opacity-60"
+            className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+          {/* Short bottom fade into the next section */}
+          <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/80 to-transparent" />
+          {/* Wide screens: dark behind the text, clear on the right. Smaller screens: a light even layer, plus the gradient on the text block below. */}
+          <div className="absolute inset-0 bg-black/45 xl:bg-transparent xl:bg-[linear-gradient(to_right,rgb(0_0_0/0.85),rgb(0_0_0/0.84)_35%,rgb(0_0_0/0.62)_calc(50%+140px),transparent_calc(50%+460px))]" />
         </div>
 
-        <div className="relative container mx-auto px-4 max-w-6xl pb-20 pt-48">
-          <p className="text-primary font-semibold tracking-[0.25em] text-xs uppercase mb-5">
+        <div className="relative container mx-auto px-4 max-w-6xl pb-20 pt-48 max-xl:bg-[linear-gradient(to_bottom,transparent,rgb(0_0_0/0.68)_11rem,rgb(0_0_0/0.5)_28rem,transparent_46rem)]">
+          <p className="text-turf-green-light font-semibold tracking-[0.25em] text-xs uppercase mb-5">
             Charlotte&apos;s Premium Turf Installer
           </p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight text-white leading-[0.95] text-balance mb-8 max-w-4xl">
             Your Backyard,{" "}
-            <span className="text-primary">Elevated.</span>
+            <span className="text-turf-green-light">Elevated.</span>
           </h1>
           <p className="text-lg md:text-xl text-white/70 max-w-xl leading-relaxed mb-10">
             Premium artificial turf installations for Charlotte homeowners who expect the best.
@@ -247,7 +250,7 @@ export default function GeneralContractorsPage() {
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <p className="text-primary font-semibold tracking-widest text-xs uppercase mb-4">Who We Are</p>
+              <p className="text-turf-green-light font-semibold tracking-widest text-xs uppercase mb-4">Who We Are</p>
               <h2 className="text-4xl md:text-5xl font-extrabold text-foreground leading-tight text-balance mb-6">
                 Charlotte&apos;s Most Trusted Turf Installer
               </h2>
@@ -288,7 +291,7 @@ export default function GeneralContractorsPage() {
       <section className="py-24 bg-card border-y border-border">
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="text-center mb-16">
-            <p className="text-primary font-semibold tracking-widest text-xs uppercase mb-4">What We Build</p>
+            <p className="text-turf-green-light font-semibold tracking-widest text-xs uppercase mb-4">What We Build</p>
             <h2 className="text-4xl md:text-5xl font-extrabold text-foreground text-balance">
               Every Backyard, Transformed
             </h2>
@@ -320,14 +323,14 @@ export default function GeneralContractorsPage() {
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="flex items-end justify-between mb-12 flex-wrap gap-4">
             <div>
-              <p className="text-primary font-semibold tracking-widest text-xs uppercase mb-3">Our Portfolio</p>
+              <p className="text-turf-green-light font-semibold tracking-widest text-xs uppercase mb-3">Our Portfolio</p>
               <h2 className="text-4xl md:text-5xl font-extrabold text-foreground text-balance leading-tight">
                 Real Projects.<br />Real Results.
               </h2>
             </div>
             <Link
               href="/portfolio"
-              className="text-primary font-semibold text-sm hover:underline underline-offset-4 flex items-center gap-1"
+              className="text-turf-green-light font-semibold text-sm hover:underline underline-offset-4 flex items-center gap-1"
             >
               View Full Portfolio
               <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
@@ -358,7 +361,7 @@ export default function GeneralContractorsPage() {
       <section className="py-24 bg-card border-y border-border">
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="text-center mb-16">
-            <p className="text-primary font-semibold tracking-widest text-xs uppercase mb-4">The Difference</p>
+            <p className="text-turf-green-light font-semibold tracking-widest text-xs uppercase mb-4">The Difference</p>
             <h2 className="text-4xl md:text-5xl font-extrabold text-foreground text-balance">
               Why Charlotte Homeowners Choose Us
             </h2>
@@ -388,7 +391,7 @@ export default function GeneralContractorsPage() {
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             {/* Left — copy */}
             <div className="lg:sticky lg:top-24">
-              <p className="text-primary font-semibold tracking-widest text-xs uppercase mb-4">Free Consultation</p>
+              <p className="text-turf-green-light font-semibold tracking-widest text-xs uppercase mb-4">Free Consultation</p>
               <h2 className="text-4xl md:text-5xl font-extrabold text-foreground leading-tight text-balance mb-6">
                 Ready to Transform Your Backyard?
               </h2>
@@ -416,12 +419,12 @@ export default function GeneralContractorsPage() {
               </div>
               <div className="p-5 bg-background border border-border rounded-xl">
                 <p className="text-xs text-muted-foreground uppercase tracking-widest font-semibold mb-1">Reach Us Directly</p>
-                <a href="mailto:zach@atlanticturfspecialists.com" className="text-lg font-bold text-primary hover:text-primary/80 transition-colors">
+                <a href="mailto:zach@atlanticturfspecialists.com" className="text-lg font-bold text-turf-green-light hover:text-turf-green-light/80 transition-colors">
                   zach@atlanticturfspecialists.com
                 </a>
                 <PhoneLink
                   href="tel:+17049956265"
-                  className="block mt-2 text-lg font-bold text-primary hover:text-primary/80 transition-colors"
+                  className="block mt-2 text-lg font-bold text-turf-green-light hover:text-turf-green-light/80 transition-colors"
                 >
                   (704) 995-6265
                 </PhoneLink>

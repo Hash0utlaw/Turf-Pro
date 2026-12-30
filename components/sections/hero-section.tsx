@@ -14,28 +14,29 @@ export default function HeroSection() {
     <section className="relative w-full min-h-screen flex flex-col justify-end overflow-hidden bg-black">
       {/* Background image */}
       <Image
-        src="/hero-homepage-new.png"
-        alt="Professional artificial turf installation in Charlotte NC"
+        src="/portfolio/artificial-turf-aerial-backyard-drone-04.webp"
+        alt="Backyard turf lawn with palm trees, a pool and patio umbrellas behind a large brick home"
         fill
         style={{ objectFit: "cover" }}
-        quality={90}
+        sizes="100vw"
+        quality={75}
         priority
-        className="brightness-[0.45]"
       />
 
-      {/* Layered gradient for depth */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent z-[1]" />
-      <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-transparent to-transparent z-[1]" />
+      {/* Short bottom fade into the stats bar */}
+      <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/80 to-transparent z-[1]" />
+      {/* Wide screens: dark behind the text, clear on the right. Smaller screens: a light even layer, plus the gradient on the text block below. */}
+      <div className="absolute inset-0 bg-black/45 xl:bg-transparent xl:bg-[linear-gradient(to_right,rgb(0_0_0/0.85),rgb(0_0_0/0.81)_35%,rgb(0_0_0/0.62)_calc(50%+200px),transparent_calc(50%+520px))] z-[1]" />
 
       {/* Main content — left-aligned, sitting above the fold */}
-      <div className="relative z-10 container px-4 md:px-8 pb-16 md:pb-24 pt-32">
+      <div className="relative z-10 container px-4 md:px-8 pb-16 md:pb-24 pt-32 max-xl:bg-[linear-gradient(to_bottom,transparent,rgb(0_0_0/0.7)_7rem,rgb(0_0_0/0.58)_24rem,transparent_36rem)]">
         <div className="max-w-4xl">
-          <p className="text-turf-green text-sm md:text-base font-semibold tracking-[0.2em] uppercase mb-4">
+          <p className="text-turf-green-light text-sm md:text-base font-semibold tracking-[0.2em] uppercase mb-4">
             Charlotte&apos;s Premier Installer
           </p>
           <h1 className="text-5xl font-extrabold tracking-tight leading-[1.05] text-white sm:text-6xl md:text-7xl lg:text-8xl text-balance mb-6 [text-shadow:_0_2px_20px_rgb(0_0_0_/_60%)]">
             Transform Your&nbsp;Yard.<br />
-            <span className="text-turf-green">Zero Maintenance.</span>
+            <span className="text-turf-green-light">Zero Maintenance.</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-300 max-w-xl leading-relaxed mb-10 text-balance">
             Premium artificial turf for residential lawns, commercial properties, and custom putting greens across the
@@ -67,7 +68,7 @@ export default function HeroSection() {
           <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-white/10">
             {stats.map((stat) => (
               <div key={stat.label} className="flex flex-col items-center justify-center py-5 px-4 text-center">
-                <span className="text-2xl md:text-3xl font-extrabold text-turf-green leading-none">{stat.value}</span>
+                <span className="text-2xl md:text-3xl font-extrabold text-turf-green-light leading-none">{stat.value}</span>
                 <span className="text-xs md:text-sm text-gray-400 mt-1 uppercase tracking-widest">{stat.label}</span>
               </div>
             ))}
