@@ -7,7 +7,9 @@ export function CityProjects({ data }: { data: CityPageData }) {
     <section id="our-work" className="scroll-mt-32 bg-background py-16 md:py-24">
       <div className="container px-4 md:px-6">
         <div className="max-w-2xl">
-          <h2 className="text-3xl font-bold tracking-tight text-white md:text-4xl">Recent lakefront projects</h2>
+          <h2 className="text-3xl font-bold tracking-tight text-white md:text-4xl">
+            {data.projectsTitle ?? "Recent projects"}
+          </h2>
           <p className="mt-3 text-lg text-brand-gray-text">Every photo is our own crew&apos;s work.</p>
         </div>
 

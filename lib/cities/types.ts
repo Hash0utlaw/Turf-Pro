@@ -55,9 +55,15 @@ export interface CityPageData {
     imageAlt: string
   }
   chips: CityChip[]
+  /** Heading for the projects section. Defaults to "Recent projects". */
+  projectsTitle?: string
   projects: CityProject[]
   costFactors: CityCostFactor[]
   installerQuestions: string[]
   faqs: CityFaq[]
   nearby: CityNearbyLink[]
+  /** Related blog guides, shown under the FAQ. Never link price guides here. */
+  guides?: CityNearbyLink[]
+  /** Schema type for areaServed. "Place" for regions like Lake Norman. Defaults to "City". */
+  areaServedType?: "City" | "Place"
 }

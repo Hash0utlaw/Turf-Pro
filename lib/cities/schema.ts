@@ -19,7 +19,7 @@ export function buildCityJsonLd(data: CityPageData) {
     serviceType: "Artificial turf installation",
     url,
     areaServed: {
-      "@type": "City",
+      "@type": data.areaServedType ?? "City",
       name: data.name,
       containedInPlace: {
         "@type": "AdministrativeArea",

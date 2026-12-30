@@ -7,6 +7,7 @@ import { CityCost } from "./city-cost"
 import { GoogleReviews } from "@/components/reviews/google-reviews"
 import { CityInstallerQuestions } from "./city-installer-questions"
 import { CityFaq } from "./city-faq"
+import { CityGuides } from "./city-guides"
 import { CityCta } from "./city-cta"
 
 /**
@@ -32,6 +33,7 @@ export function CityPage({ data }: { data: CityPageData }) {
       <CityCost data={data} />
       <CityInstallerQuestions data={data} />
       <CityFaq data={data} />
+      <CityGuides data={data} />
       <CityCta data={data} />
     </div>
   )
