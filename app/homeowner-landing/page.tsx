@@ -181,14 +181,15 @@ export default function GeneralContractorsPage() {
             fill
             priority
             sizes="100vw"
-            className="object-cover opacity-60"
+            className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
-          {/* Keeps the text side readable; phones get an even layer because the text spans the full width */}
-          <div className="absolute inset-0 bg-black/60 md:bg-gradient-to-r md:from-black/75 md:via-black/45 md:to-transparent md:bg-transparent" />
+          {/* Short bottom fade into the next section */}
+          <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/80 to-transparent" />
+          {/* Wide screens: dark behind the text, clear on the right. Smaller screens: a light even layer, plus the gradient on the text block below. */}
+          <div className="absolute inset-0 bg-black/45 xl:bg-transparent xl:bg-[linear-gradient(to_right,rgb(0_0_0/0.85),rgb(0_0_0/0.84)_35%,rgb(0_0_0/0.62)_calc(50%+140px),transparent_calc(50%+460px))]" />
         </div>
 
-        <div className="relative container mx-auto px-4 max-w-6xl pb-20 pt-48">
+        <div className="relative container mx-auto px-4 max-w-6xl pb-20 pt-48 max-xl:bg-[linear-gradient(to_bottom,transparent,rgb(0_0_0/0.68)_11rem,rgb(0_0_0/0.5)_28rem,transparent_46rem)]">
           <p className="text-turf-green-light font-semibold tracking-[0.25em] text-xs uppercase mb-5">
             Charlotte&apos;s Premium Turf Installer
           </p>

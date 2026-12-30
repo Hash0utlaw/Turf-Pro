@@ -21,16 +21,15 @@ export default function HeroSection() {
         sizes="100vw"
         quality={75}
         priority
-        className="brightness-[0.45]"
       />
 
-      {/* Layered gradient for depth */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent z-[1]" />
-      {/* Keeps the text side readable; phones get an even layer because the text spans the full width */}
-      <div className="absolute inset-0 bg-black/55 md:bg-gradient-to-r md:from-black/75 md:via-black/45 md:to-transparent md:bg-transparent z-[1]" />
+      {/* Short bottom fade into the stats bar */}
+      <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/80 to-transparent z-[1]" />
+      {/* Wide screens: dark behind the text, clear on the right. Smaller screens: a light even layer, plus the gradient on the text block below. */}
+      <div className="absolute inset-0 bg-black/45 xl:bg-transparent xl:bg-[linear-gradient(to_right,rgb(0_0_0/0.85),rgb(0_0_0/0.81)_35%,rgb(0_0_0/0.62)_calc(50%+200px),transparent_calc(50%+520px))] z-[1]" />
 
       {/* Main content — left-aligned, sitting above the fold */}
-      <div className="relative z-10 container px-4 md:px-8 pb-16 md:pb-24 pt-32">
+      <div className="relative z-10 container px-4 md:px-8 pb-16 md:pb-24 pt-32 max-xl:bg-[linear-gradient(to_bottom,transparent,rgb(0_0_0/0.7)_7rem,rgb(0_0_0/0.58)_24rem,transparent_36rem)]">
         <div className="max-w-4xl">
           <p className="text-turf-green-light text-sm md:text-base font-semibold tracking-[0.2em] uppercase mb-4">
             Charlotte&apos;s Premier Installer
