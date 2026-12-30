@@ -2,6 +2,7 @@ import Link from "next/link"
 import { Phone } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { PhoneLink } from "@/components/phone-link"
+import { withArticle } from "@/lib/cities/text"
 import type { CityPageData } from "@/lib/cities/types"
 import { ESTIMATE_ANCHOR } from "./city-hero"
 
@@ -11,7 +12,7 @@ export function CityCta({ data }: { data: CityPageData }) {
       <div className="container px-4 md:px-6">
         <div className="rounded-2xl border border-turf-green/30 bg-turf-green-extralight px-6 py-12 text-center sm:px-10">
           <h2 className="text-3xl font-bold tracking-tight text-white md:text-4xl">
-            Ready for a {data.name} estimate?
+            Ready for {withArticle(data.name)} estimate?
           </h2>
           <p className="mt-3 text-lg text-brand-gray-text">Free site visit. Itemized quote.</p>
 

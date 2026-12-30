@@ -1,5 +1,5 @@
-import { googleProfileUrl, googleRating } from "@/lib/reviews"
 import type { CityPageData } from "./types"
+import { standardChips, guide } from "./shared"
 
 // Every local claim here comes from the site's Mooresville guide
 // (lib/blog-posts-local-seo.tsx, slug "artificial-turf-cost-mooresville-nc").
@@ -21,28 +21,23 @@ export const mooresville: CityPageData = {
     image: "/portfolio/artificial-turf-putting-green-lakefront-03.webp",
     imageAlt: "Artificial turf putting green among tall trees on a lakefront lot, with the lake behind it",
   },
-  chips: [
-    { label: `Rated ${googleRating} on Google`, href: googleProfileUrl },
-    "Licensed & insured",
-    "Free site visit",
-    "Talk to the owner, not a sales rep",
-  ],
+  chips: standardChips,
+  projectsTitle: "Recent lawn, pool and lakeside projects",
   projects: [
     {
       image: "/portfolio/bighome-pool-lake-landscape-hardscape-turf.jpg",
       alt: "Artificial turf lawn around a modern pool and spa, with the lake beyond the back fence",
       title: "Pool surround to the lake",
-      town: "Mooresville",
     },
     {
       image: "/portfolio/artificial-turf-putting-green-lakefront-04.webp",
-      alt: "Backyard putting green set among mature hardwood trees, edged with mulch beds",
-      title: "Putting green under hardwoods",
+      alt: "Backyard putting green set among mature trees, edged with mulch beds",
+      title: "Putting green under tall trees",
     },
     {
-      image: "/portfolio/artificial-turf-aerial-backyard-drone-01.webp",
-      alt: "Aerial view of a freeform pool and stone patio framed by artificial turf and a small putting green",
-      title: "Freeform pool surround",
+      image: "/portfolio/artificial-turf-installation-in-progress-01.webp",
+      alt: "Crew member brushing a new turf lawn in front of autumn woods",
+      title: "Brushing in a new lawn",
     },
     {
       image: "/portfolio/backyard-pet-friendly-lake-general-turf.jpg",
@@ -50,14 +45,14 @@ export const mooresville: CityPageData = {
       title: "Lawn to the dock",
     },
     {
-      image: "/portfolio/artificial-turf-putting-green-lakefront-05.webp",
-      alt: "Practice putting green on a lakefront lawn, with the water behind it",
-      title: "Lakefront practice green",
+      image: "/portfolio/pool-turf.jpg",
+      alt: "Diamond-pattern pavers set in turf beside a pool and raised spa",
+      title: "Diamond pavers by the spa",
     },
     {
       image: "/portfolio/pool-lake-hardscape-general-turf.jpg",
-      alt: "Stone steps from a raised spa down to an artificial turf lawn that slopes to the lake and dock",
-      title: "Pool steps to the waterline",
+      alt: "Turf lawn sloping from a raised stone spa to a lake with docks",
+      title: "Lawn from the spa to the lake",
     },
   ],
   costFactors: [
@@ -112,6 +107,7 @@ export const mooresville: CityPageData = {
         "Yes. Pet installs use antimicrobial infill and a base built to flush liquid down and away, which matters in Lake Norman humidity.",
     },
   ],
+  guides: [guide.pool, guide.hoa],
   nearby: [
     { label: "Lake Norman", href: "/lake-norman" },
     { label: "Davidson", href: "/davidson" },

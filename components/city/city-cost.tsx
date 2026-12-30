@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button"
+import { withArticle } from "@/lib/cities/text"
 import type { CityPageData } from "@/lib/cities/types"
 import { ESTIMATE_ANCHOR } from "./city-hero"
 
@@ -22,7 +23,7 @@ export function CityCost({ data }: { data: CityPageData }) {
         </div>
 
         <div className="rounded-2xl border border-brand-gray bg-brand-gray-light p-6 sm:p-8">
-          <h3 className="text-xl font-semibold text-white">What moves the number on a {data.region} lot</h3>
+          <h3 className="text-xl font-semibold text-white">What moves the number on {withArticle(data.region)} lot</h3>
           <dl className="mt-6 space-y-5">
             {data.costFactors.map((factor) => (
               <div key={factor.title} className="border-l-2 border-turf-green pl-4">
