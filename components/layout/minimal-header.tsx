@@ -15,7 +15,7 @@ export function MinimalHeader() {
             <span className="text-[15px] font-bold tracking-tight text-foreground uppercase">
               Atlantic Turf
             </span>
-            <span className="text-[10px] font-semibold tracking-[0.18em] text-turf-green uppercase">
+            <span className="text-[10px] font-semibold tracking-[0.18em] text-turf-green-light uppercase">
               Specialists
             </span>
           </span>
