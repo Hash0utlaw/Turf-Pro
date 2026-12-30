@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title: "Frequently Asked Questions | Artificial Turf Charlotte NC | Atlantic Turf Specialists",
     description:
       "Get expert answers to common questions about artificial turf installation, maintenance, costs, and benefits in Charlotte NC.",
-    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Atlantic Turf Specialists FAQ - Charlotte NC artificial turf experts" }],
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Atlantic Turf Specialists FAQ - Charlotte NC artificial turf experts" }],
   },
 }
 

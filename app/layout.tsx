@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     siteName: "Atlantic Turf Specialists",
     images: [
       {
-        url: "/opengraph-image.png",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Atlantic Turf Specialists - Charlotte NC Artificial Turf Installation",
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     title: "Artificial Turf Installation Charlotte NC | Atlantic Turf Specialists",
     description:
       "Charlotte's premier artificial turf specialists. Professional synthetic grass for residential lawns, commercial properties & putting greens. Serving Charlotte & surrounding NC areas.",
-    images: ["/opengraph-image.png"],
+    images: ["/og-image.jpg"],
   },
   robots: {
     index: true,

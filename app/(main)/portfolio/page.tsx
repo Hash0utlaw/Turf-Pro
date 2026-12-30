@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "Portfolio | Artificial Turf Installation Projects Charlotte NC | Atlantic Turf Specialists",
     description:
       "Browse our portfolio of completed artificial turf projects in Charlotte NC — residential lawns, commercial spaces, backyard putting greens, and more.",
-    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Atlantic Turf Specialists portfolio of completed turf projects" }],
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Atlantic Turf Specialists portfolio of completed turf projects" }],
   },
 }
 
