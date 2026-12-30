@@ -7,6 +7,12 @@ export interface OrganizationSchema {
   name: string
   description: string
   url: string
+  logo?: {
+    "@type": "ImageObject"
+    url: string
+    width: number
+    height: number
+  }
   telephone: string
   email?: string
   address: {
@@ -145,6 +151,13 @@ export function generateOrganizationSchema(): OrganizationSchema {
     description:
       "Professional artificial turf installation services for residential, commercial, and recreational properties in Charlotte, NC and surrounding areas including Matthews, Huntersville, Concord, and Lake Norman.",
     url: "https://www.atlanticturfspecialists.com",
+    logo: {
+      "@type": "ImageObject",
+      url: "https://www.atlanticturfspecialists.com/atlantic-turf-specialists-logo.png",
+      width: 512,
+      height: 512,
+    },
+    image: "https://www.atlanticturfspecialists.com/og-image.jpg",
     telephone: "+1-704-995-6265",
     email: "zach@atlanticturfspecialists.com",
     address: {
@@ -240,7 +253,7 @@ export function generateArticleSchema(
       url: "https://www.atlanticturfspecialists.com",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.atlanticturfspecialists.com/turf-pros-logo.png",
+        url: "https://www.atlanticturfspecialists.com/atlantic-turf-specialists-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -326,7 +339,7 @@ export function generateVideoSchema(
       name: "Atlantic Turf Specialists",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.atlanticturfspecialists.com/turf-pros-logo.png",
+        url: "https://www.atlanticturfspecialists.com/atlantic-turf-specialists-logo.png",
       },
     },
   }

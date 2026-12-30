@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     title: "Blog | Artificial Turf Tips & Insights | Atlantic Turf Specialists",
     description:
       "Expert articles and insights on artificial turf installation, maintenance, and benefits from the specialists at Atlantic Turf Specialists in Charlotte NC.",
-    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Atlantic Turf Specialists blog - Charlotte NC turf experts" }],
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Atlantic Turf Specialists blog - Charlotte NC turf experts" }],
   },
 }
 
