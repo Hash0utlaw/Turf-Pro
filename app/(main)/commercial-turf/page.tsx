@@ -78,7 +78,7 @@ const pageContent: ServicePageTemplateProps = {
     },
     {
       src: "/portfolio/school-commerical-field-turf.jpg",
-      alt: "Multi-purpose school courtyard with commercial turf and basketball court - Charlotte NC",
+      alt: "Multi-purpose school courtyard with commercial turf and basketball court - Cornelius, NC",
     },
     {
       src: "/portfolio/school-playground-field-turf.jpg",

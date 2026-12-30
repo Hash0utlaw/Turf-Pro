@@ -31,7 +31,7 @@ export async function generateMetadata(): Promise<Metadata> {
         "Safe playground turf & sports field installation in Charlotte NC. Perfect for schools, daycares, churches & recreation centers.",
       path: "/recreational-turf",
       image: "/portfolio/grace-covenant-church-playground-04.webp",
-      imageAlt: "Grace Covenant Church playground turf installation in Huntersville NC by Atlantic Turf Specialists",
+      imageAlt: "Grace Covenant Church playground turf installation in Cornelius, NC by Atlantic Turf Specialists",
       imageWidth: 2400,
       imageHeight: 1800,
     }),
@@ -231,7 +231,7 @@ export default function RecreationalTurfPage() {
             <div className="relative w-full aspect-[4/3] rounded-lg overflow-hidden shadow-lg">
               <Image
                 src="/portfolio/grace-covenant-church-playground-06.webp"
-                alt="Grace Covenant Church playground turf installation in Huntersville NC — winding rubber pathway through artificial turf with shade sails overhead"
+                alt="Grace Covenant Church playground turf installation in Cornelius, NC — winding rubber pathway through artificial turf with shade sails overhead"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -248,7 +248,7 @@ export default function RecreationalTurfPage() {
             <h2 className="text-4xl font-bold mb-4">Featured Project: Grace Covenant Church</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Our first commercial playground installation — a full indoor-courtyard turf system for Grace Covenant
-              Church in Huntersville, NC, complete with winding rubber pathways, shade sails, and nature-inspired play
+              Church in Cornelius, NC, complete with winding rubber pathways, shade sails, and nature-inspired play
               equipment.
             </p>
           </div>
@@ -256,7 +256,7 @@ export default function RecreationalTurfPage() {
             <div className="relative overflow-hidden rounded-xl aspect-square">
               <Image
                 src="/portfolio/grace-covenant-church-playground-04.webp"
-                alt="Aerial view of Grace Covenant Church full playground courtyard with shade sails, rope net, and winding rubber path — Huntersville NC"
+                alt="Aerial view of Grace Covenant Church full playground courtyard with shade sails, rope net, and winding rubber path — Cornelius, NC"
                 fill
                 sizes="(max-width: 768px) 50vw, 33vw"
                 className="object-cover hover:scale-105 transition-transform duration-300"
@@ -274,7 +274,7 @@ export default function RecreationalTurfPage() {
             <div className="relative overflow-hidden rounded-xl aspect-square">
               <Image
                 src="/portfolio/grace-covenant-church-playground-02.webp"
-                alt="Grace Covenant Church playground turf with pirate ship play structure and winding rubber path — Huntersville NC"
+                alt="Grace Covenant Church playground turf with pirate ship play structure and winding rubber path — Cornelius, NC"
                 fill
                 sizes="(max-width: 768px) 50vw, 33vw"
                 className="object-cover hover:scale-105 transition-transform duration-300"
@@ -301,7 +301,7 @@ export default function RecreationalTurfPage() {
             <div className="relative overflow-hidden rounded-xl aspect-square">
               <Image
                 src="/portfolio/grace-covenant-church-playground-03.webp"
-                alt="Grace Covenant Church playground turf with KOMPAN playhouse and slide beside rubber safety pathway — Huntersville NC"
+                alt="Grace Covenant Church playground turf with KOMPAN playhouse and slide beside rubber safety pathway — Cornelius, NC"
                 fill
                 sizes="(max-width: 768px) 50vw, 33vw"
                 className="object-cover hover:scale-105 transition-transform duration-300"

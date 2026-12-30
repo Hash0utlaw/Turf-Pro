@@ -29,7 +29,7 @@ export const metadata: Metadata = {
       "Fast, reliable artificial turf subcontractor for GCs and builders across Charlotte NC. Licensed, insured, and experienced on commercial and residential scopes.",
     path: "/general-contractors",
     image: "/portfolio/artificial-turf-commercial-install-01.webp",
-    imageAlt: "Commercial artificial turf installation by Atlantic Turf Specialists — Charlotte NC",
+    imageAlt: "Commercial artificial turf installation by Atlantic Turf Specialists — Lake Norman area, NC",
     imageWidth: 2400,
     imageHeight: 1800,
   }),
@@ -103,13 +103,13 @@ const scopes = [
     title: "Commercial Developments",
     body: "From mixed-use courtyards to HOA common areas to corporate campuses — we deliver commercial-grade installations that hold up under heavy traffic and scrutiny.",
     src: "/portfolio/artificial-turf-commercial-install-02.webp",
-    alt: "Commercial turf installation at a Charlotte NC development",
+    alt: "Commercial turf installation in Denver, NC",
   },
   {
     title: "Playground & Recreational",
     body: "ADA-compliant playground surfacing, sports fields, and recreational spaces. We have direct experience on church campuses, schools, and multi-use recreational properties.",
     src: "/portfolio/grace-covenant-church-playground-04.webp",
-    alt: "Church playground artificial turf installation — Huntersville NC",
+    alt: "Church playground artificial turf installation — Cornelius, NC",
   },
   {
     title: "Hardscape Integration",
@@ -128,14 +128,14 @@ const proofPhotos = [
   },
   {
     src: "/portfolio/artificial-turf-commercial-install-03.webp",
-    alt: "Completed commercial turf installation — Charlotte NC",
-    label: "Commercial Install — Charlotte, NC",
+    alt: "Completed commercial turf installation — Denver, NC",
+    label: "Commercial Install — Denver, NC",
     className: "",
   },
   {
     src: "/portfolio/grace-covenant-church-playground-06.webp",
-    alt: "Grace Covenant Church playground turf — Huntersville NC",
-    label: "Church Playground — Huntersville, NC",
+    alt: "Grace Covenant Church playground turf — Cornelius, NC",
+    label: "Church Playground — Cornelius, NC",
     className: "",
   },
   {
@@ -315,7 +315,7 @@ export default function GeneralContractorsLandingPage() {
               <div className="relative h-[520px] rounded-2xl overflow-hidden">
                 <Image
                   src="/portfolio/artificial-turf-commercial-install-01.webp"
-                  alt="Atlantic Turf Specialists commercial installation — Charlotte NC"
+                  alt="Atlantic Turf Specialists commercial installation — Lake Norman area, NC"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
