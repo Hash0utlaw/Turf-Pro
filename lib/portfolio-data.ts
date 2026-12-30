@@ -708,10 +708,10 @@ export const portfolioItems: PortfolioItem[] = [
     category: "commercial",
     categoryLabel: "Commercial",
     description:
-      "Artificial turf installed in a small commercial courtyard space beside a brick strip-mall building, replacing a bare concrete area beside the parking lot. A cost-effective way to add green space and curb appeal to any commercial property.",
+      "Artificial turf installed in a small commercial courtyard space beside a brick commercial building, replacing a bare concrete area beside the parking lot. A cost-effective way to add green space and curb appeal to any commercial property.",
     imageUrl: "/portfolio/artificial-turf-commercial-install-03.webp",
     details: [
-      { label: "Location", value: "Charlotte, NC" },
+      { label: "Location", value: "Denver, NC" },
       { label: "Type", value: "Commercial Curb Appeal" },
       { label: "Features", value: "Parking Lot Adjacent, Concrete Surround" },
     ],

@@ -82,7 +82,7 @@ const pageContent: ServicePageTemplateProps = {
     },
     {
       src: "/portfolio/school-playground-field-turf.jpg",
-      alt: "Safe and durable school playground with artificial turf in Charlotte area",
+      alt: "Safe and durable school playground with artificial turf in Cornelius, NC",
     },
     {
       src: "/portfolio/driveway-concrete-general-turf.jpg",
