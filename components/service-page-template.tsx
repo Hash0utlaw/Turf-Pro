@@ -2,7 +2,6 @@ import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Toaster } from "@/components/ui/toaster"
 import type { ReactNode } from "react"
 import { ImageGallery } from "@/components/image-gallery"
 
@@ -229,7 +228,6 @@ export default function ServicePageTemplate({
           </div>
         </div>
       </section>
-      <Toaster />
     </>
   )
 }
