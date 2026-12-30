@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Check, Clock, Droplets, Scissors, DollarSign, Sparkles, Star, Phone } from "lucide-react"
 import { PhoneLink } from "@/components/phone-link"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Low Maintenance Artificial Turf for Residential Yards Charlotte NC",
@@ -14,11 +15,16 @@ export const metadata: Metadata = {
     canonical: "https://www.atlanticturfspecialists.com/landing/residential-low-maintenance",
   },
   robots: { index: false, follow: true },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Low Maintenance Artificial Turf for Residential Yards | Atlantic Turf Specialists",
-    description: "Beautiful, hassle-free lawns with artificial turf. No mowing, no watering, no maintenance.",
-    images: [{ url: "/portfolio/residential-backyard-artificial-turf-landscaping.jpg" }],
-  },
+    description:
+      "Beautiful, hassle-free lawns with artificial turf. No mowing, no watering, no maintenance.",
+    path: "/landing/residential-low-maintenance",
+    image: "/portfolio/residential-backyard-artificial-turf-landscaping.jpg",
+    imageAlt: "Large sloped turf lawn below a retaining wall and a planted hillside",
+    imageWidth: 2048,
+    imageHeight: 1536,
+  }),
 }
 
 export default function ResidentialLowMaintenanceLanding() {

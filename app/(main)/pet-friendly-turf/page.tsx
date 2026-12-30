@@ -4,6 +4,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema } from "@/lib/structured-data"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -22,19 +23,16 @@ export async function generateMetadata(): Promise<Metadata> {
       "easy clean dog turf Charlotte",
       "synthetic pet grass Charlotte NC",
     ],
-    openGraph: {
+    ...buildShareMetadata({
       title: "Pet-Friendly Artificial Turf Charlotte NC | Dog Turf Installation | Atlantic Turf Specialists",
       description:
         "Safe, durable pet turf installation in Charlotte NC. Easy-clean dog runs & pet-friendly artificial grass with excellent drainage. Perfect for Charlotte's climate.",
-      images: [
-        {
-          url: "/portfolio/artificial-turf-side-yard-install-02.webp",
-          width: 1200,
-          height: 630,
-          alt: "Pet-friendly artificial turf backyard lawn in Charlotte NC",
-        },
-      ],
-    },
+      path: "/pet-friendly-turf",
+      image: "/portfolio/artificial-turf-side-yard-install-02.webp",
+      imageAlt: "Pet-friendly artificial turf backyard lawn in Charlotte NC",
+      imageWidth: 1800,
+      imageHeight: 2400,
+    }),
     alternates: {
       canonical: "https://www.atlanticturfspecialists.com/pet-friendly-turf",
     },

@@ -12,7 +12,7 @@ const services = [
   },
   {
     imageUrl: "/portfolio/school-commerical-field-turf.jpg",
-    imageAlt: "Commercial artificial turf field installation in Charlotte NC",
+    imageAlt: "Commercial artificial turf field installation in Cornelius, NC",
     title: "Commercial Turf",
     description: "Durable, professional-grade turf that elevates any business property year-round.",
     href: "/commercial-turf",
@@ -36,7 +36,7 @@ const services = [
   },
   {
     imageUrl: "/portfolio/grace-covenant-church-playground-04.webp",
-    imageAlt: "Recreational and sports artificial turf field installation in Charlotte NC",
+    imageAlt: "Recreational artificial turf playground installation in Cornelius, NC",
     title: "Recreational & Sports Turf",
     description: "High-performance surfaces for playgrounds, courts, and active outdoor areas.",
     href: "/recreational-turf",

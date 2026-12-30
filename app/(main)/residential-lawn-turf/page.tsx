@@ -5,6 +5,7 @@ import Link from "next/link"
 import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema } from "@/lib/structured-data"
 import { GoogleReviews } from "@/components/reviews/google-reviews"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Residential Artificial Turf Charlotte NC | Home Lawn Installation",
@@ -25,12 +26,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/residential-lawn-turf",
   },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Residential Artificial Turf Charlotte NC | Home Lawn Installation | Atlantic Turf Specialists",
     description:
       "Transform your Charlotte home with beautiful, maintenance-free artificial turf. Perfect for backyards, front yards & pool areas. Serving Ballantyne, Myers Park, Lake Norman & all Charlotte suburbs.",
-    images: [{ url: "/portfolio/backyard-turf.jpg" }],
-  },
+    path: "/residential-lawn-turf",
+    image: "/portfolio/backyard-turf.jpg",
+    imageAlt: "Shaded backyard turf lawn curving around mature trees",
+    imageWidth: 2400,
+    imageHeight: 1800,
+  }),
 }
 
 const pageContent: ServicePageTemplateProps = {

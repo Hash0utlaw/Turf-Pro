@@ -4,6 +4,7 @@ import { DollarSign, Shield, Zap } from "lucide-react"
 import Link from "next/link"
 import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema } from "@/lib/structured-data"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Commercial Artificial Turf Charlotte NC | Business Turf Installation",
@@ -24,12 +25,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/commercial-turf",
   },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Commercial Artificial Turf Charlotte NC | Business Turf Installation | Atlantic Turf Specialists",
     description:
       "Professional commercial turf installation in Charlotte NC. Perfect for restaurants, breweries, office parks, apartments & HOAs. Durable, low-maintenance synthetic grass.",
-    images: [{ url: "/portfolio/rooftop-general-turf-low-maintenance.jpg" }],
-  },
+    path: "/commercial-turf",
+    image: "/portfolio/rooftop-general-turf-low-maintenance.jpg",
+    imageAlt: "Turf on a commercial rooftop terrace with lounge seating and a plank walkway",
+    imageWidth: 1440,
+    imageHeight: 1080,
+  }),
 }
 
 const pageContent: ServicePageTemplateProps = {
@@ -73,7 +78,7 @@ const pageContent: ServicePageTemplateProps = {
     },
     {
       src: "/portfolio/school-commerical-field-turf.jpg",
-      alt: "Multi-purpose school courtyard with commercial turf and basketball court - Charlotte NC",
+      alt: "Multi-purpose school courtyard with commercial turf and basketball court - Cornelius, NC",
     },
     {
       src: "/portfolio/school-playground-field-turf.jpg",

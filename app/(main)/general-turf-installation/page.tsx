@@ -3,6 +3,7 @@ import ServicePageTemplate, { type ServicePageTemplateProps } from "@/components
 import { Layers, ShieldCheck, Clock } from "lucide-react"
 import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema } from "@/lib/structured-data"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Expert Turf Installation Services | The Perfect Foundation",
@@ -11,16 +12,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/general-turf-installation",
   },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Expert Turf Installation Services | The Perfect Foundation | Atlantic Turf Specialists",
-    description: "Learn about our meticulous turf installation process, ensuring a flawless and long-lasting result.",
-    images: [{ url: "/portfolio/sports-field-aritifical-turf-hero.jpg" }],
-  },
+    description:
+      "Learn about our meticulous turf installation process, ensuring a flawless and long-lasting result.",
+    path: "/general-turf-installation",
+    image: "/portfolio/grace-covenant-church-playground-05.webp",
+    imageAlt: "Turf play courtyard with a small wooden playhouse, a balance log and shade sails overhead",
+    imageWidth: 2400,
+    imageHeight: 1800,
+  }),
 }
 
 const pageContent: ServicePageTemplateProps = {
-  heroImageSrc: "/portfolio/sports-field-aritifical-turf-hero.jpg",
-  heroImageAlt: "A pristine artificial turf sports field at sunrise, with a white line in the foreground.",
+  heroImageSrc: "/portfolio/grace-covenant-church-playground-05.webp",
+  heroImageAlt: "Turf play courtyard with a small wooden playhouse, a balance log and shade sails overhead",
   heroTitle: "Expert Turf Installation",
   heroSubtitle:
     "A perfect lawn starts with a flawless installation. Our certified team uses industry-leading techniques to ensure your turf is beautiful, durable, and long-lasting.",

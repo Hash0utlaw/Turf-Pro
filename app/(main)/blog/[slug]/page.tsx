@@ -2,7 +2,7 @@ import { blogPosts } from "@/lib/blog-data"
 import { notFound } from "next/navigation"
 import Image from "next/image"
 import Link from "next/link"
-import type { Metadata, ResolvingMetadata } from "next"
+import type { Metadata } from "next"
 import { Calendar, ArrowLeft } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { StructuredData } from "@/components/structured-data"
@@ -22,7 +22,7 @@ export async function generateStaticParams() {
     }))
 }
 
-export async function generateMetadata({ params }: BlogPostPageProps, parent: ResolvingMetadata): Promise<Metadata> {
+export async function generateMetadata({ params }: BlogPostPageProps): Promise<Metadata> {
   const { slug } = await params
   const post = blogPosts.find((p) => p.slug === slug && p.isPublished)
 
@@ -32,7 +32,6 @@ export async function generateMetadata({ params }: BlogPostPageProps, parent: Re
     }
   }
 
-  const previousImages = (await parent).openGraph?.images || []
   const url = `https://www.atlanticturfspecialists.com/blog/${slug}`
 
   return {
@@ -46,8 +45,9 @@ export async function generateMetadata({ params }: BlogPostPageProps, parent: Re
     openGraph: {
       title: post.title,
       description: post.excerpt,
-      images: [post.image, ...previousImages],
+      images: [post.image],
       type: "article",
+      siteName: "Atlantic Turf Specialists",
       publishedTime: post.date,
       authors: ["Atlantic Turf Specialists"],
       url: url,
@@ -117,7 +117,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </div>
 
             <div className="relative w-full aspect-video mb-8 rounded-lg overflow-hidden">
-              <Image src={post.image || "/placeholder.svg"} alt={post.title} fill className="object-cover" priority />
+              <Image src={post.image || "/placeholder.svg"} alt={post.imageAlt ?? post.title} fill className="object-cover" priority />
             </div>
 
             <div

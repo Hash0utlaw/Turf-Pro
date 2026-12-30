@@ -18,6 +18,8 @@ export interface PortfolioItem {
   description: string
   imageUrl: string
   gallery?: string[]
+  /** One per gallery photo, in order. Falls back to the title and photo number. */
+  galleryAlts?: string[]
   details: { label: string; value: string }[]
 }
 
@@ -624,14 +626,14 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     id: "commercial-brewery-patio-turf-01",
-    title: "Cowart Brewing Co. — Outdoor Patio Turf",
+    title: "King Canary Brewing — Outdoor Patio Turf",
     category: "commercial",
     categoryLabel: "Commercial",
     description:
-      "Artificial turf installed throughout the outdoor patio of Cowart Brewing Co., running on both sides of a concrete walkway beneath a sleek modern louvered pergola. A white picket fence and the brewery's branded wall make this a standout commercial transformation.",
+      "Artificial turf installed throughout the outdoor patio of King Canary Brewing, running on both sides of a concrete walkway beneath a sleek modern louvered pergola. A white picket fence and the brewery's branded wall make this a standout commercial transformation.",
     imageUrl: "/portfolio/artificial-turf-commercial-install-01.webp",
     details: [
-      { label: "Location", value: "Charlotte, NC" },
+      { label: "Location", value: "Lake Norman area, NC" },
       { label: "Type", value: "Commercial Patio / Brewery" },
       { label: "Features", value: "Louvered Pergola, Concrete Path, Branded Space" },
     ],
@@ -778,7 +780,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "commercial",
     categoryLabel: "Commercial",
     description:
-      "Complete outdoor patio transformation for Two Canes Brewing featuring premium artificial turf installation with modern outdoor furniture and umbrellas, creating an inviting year-round entertainment space.",
+      "Complete outdoor patio transformation for King Canary Brewing featuring premium artificial turf installation with modern outdoor furniture and umbrellas, creating an inviting year-round entertainment space.",
     imageUrl: "/portfolio/commercial-turf-brewery.jpg",
     gallery: [
       "/portfolio/commercial-turf-brewery.jpg",
@@ -929,20 +931,6 @@ export const portfolioItems: PortfolioItem[] = [
       { label: "Process", value: "Infill Application" },
       { label: "Location", value: "Residential Project" },
       { label: "Area", value: "800 sq ft" },
-    ],
-  },
-  {
-    id: "stadium-sports-field",
-    title: "Professional Sports Field Turf",
-    category: "recreational",
-    categoryLabel: "Recreational",
-    description:
-      "A professional-grade sports field with durable, high-performance artificial turf, ready for action under the morning sun.",
-    imageUrl: "/portfolio/sports-field-aritifical-turf-hero.jpg",
-    details: [
-      { label: "Application", value: "Sports & Athletics" },
-      { label: "Features", value: "High-Traffic, All-Weather" },
-      { label: "Area", value: "50,000+ sq ft" },
     ],
   },
   {
@@ -1345,7 +1333,11 @@ export const portfolioItems: PortfolioItem[] = [
     imageUrl: "/portfolio/pool-deck-artificial-turf-aerial-view.jpg",
     gallery: [
       "/portfolio/pool-deck-artificial-turf-aerial-view.jpg",
-      "/portfolio/modern-pool-artificial-turf-hardscape.jpg",
+      "/portfolio/pool-hardscape-general-turf-bighome.jpg",
+    ],
+    galleryAlts: [
+      "Turf meeting a curved stone pool coping, seen from above",
+      "Aerial view of a backyard with a pool and spa, a turf lawn and a fire pit patio",
     ],
     details: [
       { label: "Location", value: "Modern Residential" },

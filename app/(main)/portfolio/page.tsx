@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import PortfolioClient from "./portfolio-client"
 import { portfolioItems } from "@/lib/portfolio-data"
 import { StructuredData } from "@/components/structured-data"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Portfolio | Artificial Turf Installation Projects Charlotte NC",
@@ -19,12 +20,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/portfolio",
   },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Portfolio | Artificial Turf Installation Projects Charlotte NC | Atlantic Turf Specialists",
     description:
       "Browse our portfolio of completed artificial turf projects in Charlotte NC — residential lawns, commercial spaces, backyard putting greens, and more.",
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Atlantic Turf Specialists portfolio of completed turf projects" }],
-  },
+    path: "/portfolio",
+    image: "/og-image.jpg",
+    imageAlt: "Atlantic Turf Specialists portfolio of completed turf projects",
+    imageWidth: 1200,
+    imageHeight: 630,
+  }),
 }
 
 const portfolioSchema = {

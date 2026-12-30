@@ -6,6 +6,8 @@ export interface BlogPost {
   date: string
   author: string
   image: string
+  /** Describes the photo. Falls back to the title. */
+  imageAlt?: string
   excerpt: string
   content: string
   publishedAt: string
@@ -606,7 +608,8 @@ export const blogPosts: BlogPost[] = [
     title: "Artificial Turf Drainage Systems: The Complete Guide to Preventing Water Issues in 2025",
     date: "2025-09-11",
     author: "Atlantic Turf Specialists Team",
-    image: "/portfolio/drainage-installation.jpg",
+    image: "/portfolio/commercial-turf-installation-workers.jpg",
+    imageAlt: "Three crew members rolling out turf over a gray stone base at a fenced site",
     excerpt:
       "Discover everything you need to know about artificial turf drainage systems. This comprehensive guide covers drainage design, installation techniques, maintenance, and troubleshooting to ensure your synthetic lawn performs perfectly in all weather conditions.",
     content: `
@@ -1458,7 +1461,8 @@ export const blogPosts: BlogPost[] = [
     title: "The Ultimate Guide to Pet-Friendly Artificial Turf: A Safe & Clean Solution for Your Furry Friends",
     date: "2025-08-04",
     author: "Atlantic Turf Specialists Team",
-    image: "/portfolio/pet-friendly-lawn-turf-hero.jpg",
+    image: "/portfolio/privacy-fence-general-turf-backyard.jpg",
+    imageAlt: "Fenced backyard turf lawn with a retaining wall and a wood privacy fence",
     excerpt:
       "Is artificial turf right for your pets? This ultimate guide covers everything you need to know about pet-friendly turf, from key benefits and safety features to installation and maintenance. Create the perfect yard for your furry family members.",
     content: `
@@ -1778,7 +1782,8 @@ export const blogPosts: BlogPost[] = [
     title: "Top 5 Maintenance Tips for Your Artificial Turf",
     date: "2025-07-11",
     author: "Atlantic Turf Specialists Team",
-    image: "/portfolio/sports-field-aritifical-turf-hero.jpg",
+    image: "/portfolio/grace-covenant-church-playground-03.webp",
+    imageAlt: "Turf play area with a wooden playhouse and slide beside a curved gray path",
     excerpt:
       "Keep your artificial lawn looking pristine with these five simple maintenance tips. From regular brushing to dealing with spills, we've got you covered.",
     content: `
@@ -1813,7 +1818,8 @@ export const blogPosts: BlogPost[] = [
     title: "How to Choose the Right Artificial Turf for Your Home",
     date: "2025-07-04",
     author: "Atlantic Turf Specialists Team",
-    image: "/portfolio/pet-friendly-lawn-turf-hero.jpg",
+    image: "/portfolio/artificial-turf-backyard-install-04.webp",
+    imageAlt: "Wide backyard turf lawn beside a mulch bed, with a brick home and garage behind it",
     excerpt:
       "Not all turf is created equal. Learn about the key factors to consider when selecting the perfect artificial grass for your residential needs.",
     content: `

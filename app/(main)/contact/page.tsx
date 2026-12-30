@@ -4,6 +4,7 @@ import Script from "next/script"
 import Image from "next/image"
 import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Contact Us | Free Turf Quote Charlotte NC",
@@ -19,12 +20,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/contact",
   },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Contact Us | Free Turf Quote Charlotte NC | Atlantic Turf Specialists",
     description:
       "Get a free artificial turf quote from Atlantic Turf Specialists. Call (704) 995-6265 or submit our online form. Serving Charlotte, NC and surrounding areas.",
-    images: [{ url: "/contact-hero.jpg", width: 1200, height: 630, alt: "Atlantic Turf Specialists contact and service area - Charlotte NC" }],
-  },
+    path: "/contact",
+    image: "/contact-hero.jpg",
+    imageAlt: "Atlantic Turf Specialists contact and service area - Charlotte NC",
+    imageWidth: 1024,
+    imageHeight: 1024,
+  }),
 }
 
 

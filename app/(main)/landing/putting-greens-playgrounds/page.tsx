@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Check, Users, Trophy, Heart, Shield, Sparkles, Phone } from "lucide-react"
 import { PhoneLink } from "@/components/phone-link"
 import { GoogleReviews } from "@/components/reviews/google-reviews"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Custom Putting Greens & Playground Turf Installation Charlotte NC",
@@ -15,11 +16,16 @@ export const metadata: Metadata = {
     canonical: "https://www.atlanticturfspecialists.com/landing/putting-greens-playgrounds",
   },
   robots: { index: false, follow: true },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Custom Putting Greens & Playground Turf | Atlantic Turf Specialists",
-    description: "Bring the fun home with custom putting greens and safe playground turf for your backyard.",
-    images: [{ url: "/portfolio/backyard-tennis-court-putting-green-combo.jpg" }],
-  },
+    description:
+      "Bring the fun home with custom putting greens and safe playground turf for your backyard.",
+    path: "/landing/putting-greens-playgrounds",
+    image: "/portfolio/backyard-tennis-court-putting-green-combo.jpg",
+    imageAlt: "Backyard putting green next to a sport court, with trees behind it",
+    imageWidth: 1536,
+    imageHeight: 2048,
+  }),
 }
 
 export default function PuttingGreensPlaygroundsLanding() {

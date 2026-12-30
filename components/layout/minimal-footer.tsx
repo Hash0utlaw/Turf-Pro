@@ -9,7 +9,7 @@ export function MinimalFooter() {
           <p className="text-brand-gray-text">Fully licensed &amp; insured in North Carolina</p>
 
           <div className="flex items-center gap-6">
-            <PhoneLink href="tel:+17049956265" className="font-semibold text-turf-green hover:text-turf-green/80 transition-colors">
+            <PhoneLink href="tel:+17049956265" className="font-semibold text-turf-green-light hover:text-turf-green-light/80 transition-colors">
               (704) 995-6265
             </PhoneLink>
             <a

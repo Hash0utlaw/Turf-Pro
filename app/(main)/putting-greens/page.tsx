@@ -3,6 +3,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema, generateVideoSchema } from "@/lib/structured-data"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Backyard Putting Green Installation Charlotte NC | Custom Golf Greens",
@@ -23,12 +24,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/putting-greens",
   },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Backyard Putting Green Installation Charlotte NC | Custom Golf Greens | Atlantic Turf Specialists",
     description:
       "Custom backyard putting green installation in Charlotte NC. Professional-grade synthetic turf with true ball roll. Perfect for Lake Norman, Ballantyne & Myers Park homes.",
-    images: [{ url: "/putting-green-with-night-lighting.jpg", width: 1200, height: 630, alt: "Custom backyard putting green installation in Charlotte NC by Atlantic Turf Specialists" }],
-  },
+    path: "/putting-greens",
+    image: "/putting-green-with-night-lighting.jpg",
+    imageAlt: "Custom backyard putting green installation in Charlotte NC by Atlantic Turf Specialists",
+    imageWidth: 1024,
+    imageHeight: 1024,
+  }),
 }
 
 const galleryImages = [
