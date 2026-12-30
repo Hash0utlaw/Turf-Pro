@@ -5,7 +5,6 @@ import { Button } from "@/components/ui/button"
 import { Target, PawPrint, Zap, Users, Wrench, Building } from "lucide-react"
 import type { Metadata } from "next"
 import ContactDialog from "@/components/contact-dialog"
-import { Toaster } from "@/components/ui/toaster"
 import { StructuredData } from "@/components/structured-data"
 import { generateBreadcrumbSchema } from "@/lib/structured-data"
 
@@ -174,7 +173,6 @@ export default function AllServicesPage() {
           </div>
         </div>
       </section>
-      <Toaster />
     </>
   )
 }

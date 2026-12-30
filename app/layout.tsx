@@ -4,7 +4,7 @@ import { Inter } from "next/font/google"
 import Script from "next/script"
 import { Analytics } from "@vercel/analytics/react"
 import "./globals.css"
-import { Toaster } from "@/components/ui/toaster"
+import { Toaster } from "sonner"
 import { CookieConsentBanner } from "@/components/cookie-consent-banner"
 import { StructuredData } from "@/components/structured-data"
 import { generateOrganizationSchema } from "@/lib/structured-data"
@@ -116,7 +116,7 @@ export default function RootLayout({
       </head>
       <body className={inter.className}>
         <div className="relative flex min-h-screen flex-col">{children}</div>
-        <Toaster />
+        <Toaster theme="dark" position="top-center" richColors closeButton />
         <CookieConsentBanner />
         <Analytics />
       </body>

@@ -156,7 +156,15 @@ export function ContactPageClient({ showProjectDetails = false }: { showProjectD
       })
     }
 
-    const result: SendContactEmailResult = await sendContactEmail(values)
+    let result: SendContactEmailResult
+    try {
+      result = await sendContactEmail(values)
+    } catch {
+      toast.error("Something went wrong", {
+        description: "We couldn't send your message. Please call us at (704) 995-6265 or try again in a few minutes.",
+      })
+      return
+    }
 
     if (result.success) {
       trackFormConversion()
