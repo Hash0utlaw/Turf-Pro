@@ -3,6 +3,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema, generateVideoSchema } from "@/lib/structured-data"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -24,19 +25,16 @@ export async function generateMetadata(): Promise<Metadata> {
     alternates: {
       canonical: "https://www.atlanticturfspecialists.com/recreational-turf",
     },
-    openGraph: {
+    ...buildShareMetadata({
       title: "Playground & Sports Turf Charlotte NC | Recreational Turf Installation | Atlantic Turf Specialists",
       description:
         "Safe playground turf & sports field installation in Charlotte NC. Perfect for schools, daycares, churches & recreation centers.",
-      images: [
-        {
-          url: "/portfolio/grace-covenant-church-playground-04.webp",
-          width: 1200,
-          height: 630,
-          alt: "Grace Covenant Church playground turf installation in Huntersville NC by Atlantic Turf Specialists",
-        },
-      ],
-    },
+      path: "/recreational-turf",
+      image: "/portfolio/grace-covenant-church-playground-04.webp",
+      imageAlt: "Grace Covenant Church playground turf installation in Huntersville NC by Atlantic Turf Specialists",
+      imageWidth: 2400,
+      imageHeight: 1800,
+    }),
   }
 }
 

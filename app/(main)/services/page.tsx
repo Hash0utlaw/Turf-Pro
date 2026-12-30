@@ -7,6 +7,7 @@ import type { Metadata } from "next"
 import ContactDialog from "@/components/contact-dialog"
 import { StructuredData } from "@/components/structured-data"
 import { generateBreadcrumbSchema } from "@/lib/structured-data"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -26,18 +27,16 @@ export async function generateMetadata(): Promise<Metadata> {
       "commercial turf",
       "residential turf",
     ],
-    openGraph: {
+    ...buildShareMetadata({
       title: "Comprehensive Artificial Turf Services | Atlantic Turf Specialists",
-      description: "Discover all the ways Atlantic Turf Specialists can transform your outdoor and indoor spaces with premium turf.",
-      images: [
-        {
-          url: "/all-services-overview.png",
-          width: 1200,
-          height: 630,
-          alt: "Overview of Various Turf Applications",
-        },
-      ],
-    },
+      description:
+        "Discover all the ways Atlantic Turf Specialists can transform your outdoor and indoor spaces with premium turf.",
+      path: "/services",
+      image: "/all-services-overview.png",
+      imageAlt: "Overview of Various Turf Applications",
+      imageWidth: 1024,
+      imageHeight: 680,
+    }),
   }
 }
 

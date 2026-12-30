@@ -4,6 +4,7 @@ import Script from "next/script"
 import { ContactPageClient } from "@/app/(main)/contact/ContactPageClient"
 import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Turf Subcontractor for General Contractors Charlotte NC",
@@ -22,19 +23,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/general-contractors",
   },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Turf Subcontractor for General Contractors | Atlantic Turf Specialists — Charlotte NC",
     description:
       "Fast, reliable artificial turf subcontractor for GCs and builders across Charlotte NC. Licensed, insured, and experienced on commercial and residential scopes.",
-    images: [
-      {
-        url: "/portfolio/artificial-turf-commercial-install-01.webp",
-        width: 1200,
-        height: 630,
-        alt: "Commercial artificial turf installation by Atlantic Turf Specialists — Charlotte NC",
-      },
-    ],
-  },
+    path: "/general-contractors",
+    image: "/portfolio/artificial-turf-commercial-install-01.webp",
+    imageAlt: "Commercial artificial turf installation by Atlantic Turf Specialists — Charlotte NC",
+    imageWidth: 2400,
+    imageHeight: 1800,
+  }),
 }
 
 const structuredData = {

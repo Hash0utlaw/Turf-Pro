@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -14,6 +15,16 @@ export async function generateMetadata(): Promise<Metadata> {
       index: true,
       follow: true,
     },
+    ...buildShareMetadata({
+      title: "Privacy Policy | Atlantic Turf Specialists",
+      description:
+        "Read the Privacy Policy for Atlantic Turf Specialists to understand how we collect, use, and protect your personal data.",
+      path: "/privacy-policy",
+      image: "/og-image.jpg",
+      imageAlt: "Atlantic Turf Specialists - Charlotte NC Artificial Turf Installation",
+      imageWidth: 1200,
+      imageHeight: 630,
+    }),
   }
 }
 

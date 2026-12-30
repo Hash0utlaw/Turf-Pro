@@ -3,6 +3,7 @@ import ServicePageTemplate, { type ServicePageTemplateProps } from "@/components
 import { Layers, ShieldCheck, Clock } from "lucide-react"
 import { StructuredData } from "@/components/structured-data"
 import { generateServiceSchema, generateBreadcrumbSchema } from "@/lib/structured-data"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Expert Turf Installation Services | The Perfect Foundation",
@@ -11,11 +12,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/general-turf-installation",
   },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Expert Turf Installation Services | The Perfect Foundation | Atlantic Turf Specialists",
-    description: "Learn about our meticulous turf installation process, ensuring a flawless and long-lasting result.",
-    images: [{ url: "/portfolio/sports-field-aritifical-turf-hero.jpg" }],
-  },
+    description:
+      "Learn about our meticulous turf installation process, ensuring a flawless and long-lasting result.",
+    path: "/general-turf-installation",
+    image: "/portfolio/sports-field-aritifical-turf-hero.jpg",
+    imageAlt: "A pristine artificial turf sports field at sunrise, with a white line in the foreground.",
+    imageWidth: 1456,
+    imageHeight: 816,
+  }),
 }
 
 const pageContent: ServicePageTemplateProps = {

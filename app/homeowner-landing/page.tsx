@@ -6,6 +6,7 @@ import { ContactPageClient } from "@/app/(main)/contact/ContactPageClient"
 import { StructuredData } from "@/components/structured-data"
 import { PhoneLink } from "@/components/phone-link"
 import { GoogleReviews } from "@/components/reviews/google-reviews"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Premium Artificial Turf Installation Charlotte NC",
@@ -25,19 +26,16 @@ export const metadata: Metadata = {
     canonical: "https://www.atlanticturfspecialists.com/homeowner-landing",
   },
   robots: { index: false, follow: true },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Premium Artificial Turf Installation Charlotte NC | Atlantic Turf Specialists",
     description:
       "Transform your Charlotte backyard with premium artificial turf. Custom putting greens, pool surrounds, and full lawn installs by Atlantic Turf Specialists.",
-    images: [
-      {
-        url: "/portfolio/artificial-turf-luxury-estate-install-01.webp",
-        width: 1200,
-        height: 630,
-        alt: "Luxury backyard artificial turf installation by Atlantic Turf Specialists — Charlotte NC",
-      },
-    ],
-  },
+    path: "/homeowner-landing",
+    image: "/portfolio/artificial-turf-luxury-estate-install-01.webp",
+    imageAlt: "Luxury backyard artificial turf installation by Atlantic Turf Specialists — Charlotte NC",
+    imageWidth: 2400,
+    imageHeight: 1800,
+  }),
 }
 
 const structuredData = {

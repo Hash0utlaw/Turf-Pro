@@ -5,6 +5,7 @@ import { ChevronDown } from "lucide-react"
 import { StructuredData } from "@/components/structured-data"
 import { generateBreadcrumbSchema, generateFaqSchema } from "@/lib/structured-data"
 import { PhoneLink } from "@/components/phone-link"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   title: "Frequently Asked Questions | Artificial Turf Charlotte NC",
@@ -23,12 +24,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/faq",
   },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Frequently Asked Questions | Artificial Turf Charlotte NC | Atlantic Turf Specialists",
     description:
       "Get expert answers to common questions about artificial turf installation, maintenance, costs, and benefits in Charlotte NC.",
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Atlantic Turf Specialists FAQ - Charlotte NC artificial turf experts" }],
-  },
+    path: "/faq",
+    image: "/og-image.jpg",
+    imageAlt: "Atlantic Turf Specialists FAQ - Charlotte NC artificial turf experts",
+    imageWidth: 1200,
+    imageHeight: 630,
+  }),
 }
 
 const faqData = [

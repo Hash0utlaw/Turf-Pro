@@ -2,6 +2,7 @@ import { blogPosts } from "@/lib/blog-data"
 import { BlogPostCard } from "@/components/blog-post-card"
 import type { Metadata } from "next"
 import Image from "next/image"
+import { buildShareMetadata } from "@/lib/seo/page-metadata"
 
 export const metadata: Metadata = {
   // The root layout appends "| Atlantic Turf Specialists" via its title template.
@@ -20,12 +21,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.atlanticturfspecialists.com/blog",
   },
-  openGraph: {
+  ...buildShareMetadata({
     title: "Blog | Artificial Turf Tips & Insights | Atlantic Turf Specialists",
     description:
       "Expert articles and insights on artificial turf installation, maintenance, and benefits from the specialists at Atlantic Turf Specialists in Charlotte NC.",
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Atlantic Turf Specialists blog - Charlotte NC turf experts" }],
-  },
+    path: "/blog",
+    image: "/og-image.jpg",
+    imageAlt: "Atlantic Turf Specialists blog - Charlotte NC turf experts",
+    imageWidth: 1200,
+    imageHeight: 630,
+  }),
 }
 
 export default function BlogPage() {
